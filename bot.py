@@ -3,6 +3,7 @@ import os
 import json
 import random
 import hashlib
+import html
 import requests
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -120,10 +121,10 @@ def main():
     word = words[state["order"][state["next_index"]]]
 
     message = (
-        f"🇪🇸 {word['spanish']}\n"
-        f"🇮🇷 {word['persian']}\n\n"
-        f"💬 {word['example']}\n"
-        f"{word['example_persian']}"
+        f"🇪🇸 {html.escape(word['spanish'])}\n"
+        f"🇮🇷 <tg-spoiler>{html.escape(word['persian'])}</tg-spoiler>\n\n"
+        f"💬 {html.escape(word['example'])}\n"
+        f"{html.escape(word['example_persian'])}"
     )
 
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
@@ -132,7 +133,8 @@ def main():
         url,
         data={
             "chat_id": CHANNEL_ID,
-            "text": message
+            "text": message,
+            "parse_mode": "HTML"
         },
         timeout=20
     )
