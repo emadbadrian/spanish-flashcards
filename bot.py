@@ -124,7 +124,7 @@ def main():
         f"🇪🇸 {html.escape(word['spanish'])}\n"
         f"🇮🇷 <tg-spoiler>{html.escape(word['persian'])}</tg-spoiler>\n\n"
         f"💬 {html.escape(word['example'])}\n"
-        f"{html.escape(word['example_persian'])}"
+        f"<tg-spoiler>{html.escape(word['example_persian'])}</tg-spoiler>"
     )
 
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
