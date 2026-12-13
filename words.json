@@ -26,8 +26,8 @@
   {
     "spanish": "el padre",
     "persian": "پدر",
-    "example": "Mi padre trabaja en una oficina.",
-    "example_persian": "پدرم در یک اداره کار می‌کند."
+    "example": "El padre de Ana trabaja en una oficina.",
+    "example_persian": "پدر آنا در یک اداره کار می‌کند."
   },
   {
     "spanish": "el estudiante",
@@ -1598,8 +1598,8 @@
   {
     "spanish": "la madre",
     "persian": "مادر",
-    "example": "Mi madre trabaja en una escuela.",
-    "example_persian": "مادرم در یک مدرسه کار می‌کند."
+    "example": "La madre de Luis trabaja en una escuela.",
+    "example_persian": "مادر لوئیس در یک مدرسه کار می‌کند."
   },
   {
     "spanish": "el vino",
@@ -6106,12 +6106,6 @@
     "persian": "سویا",
     "example": "Sevilla está en el sur de España.",
     "example_persian": "سویا در جنوب اسپانیاست."
-  },
-  {
-    "spanish": "Madrid",
-    "persian": "مادرید",
-    "example": "Sevilla es una ciudad de España.",
-    "example_persian": "سِویا شهری در اسپانیاست."
   },
   {
     "spanish": "Medellín",
