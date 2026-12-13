@@ -26,8 +26,8 @@
   {
     "spanish": "el padre",
     "persian": "پدر",
-    "example": "Mi padre es abogado.",
-    "example_persian": "پدرم وکیل است."
+    "example": "Mi padre trabaja en una oficina.",
+    "example_persian": "پدرم در یک اداره کار می‌کند."
   },
   {
     "spanish": "el estudiante",
@@ -110,8 +110,8 @@
   {
     "spanish": "por primera vez",
     "persian": "برای اولین بار",
-    "example": "Visito Madrid por primera vez.",
-    "example_persian": "برای اولین بار از مادرید دیدن می‌کنم."
+    "example": "Visito una ciudad nueva por primera vez.",
+    "example_persian": "برای اولین بار از یک شهر جدید دیدن می‌کنم."
   },
   {
     "spanish": "alguien",
@@ -272,8 +272,8 @@
   {
     "spanish": "LLAMARSE — نام داشتن؛ نامیده شدن\n\nPresente:\nYo: me llamo\nTú: te llamas\nÉl / Ella / Usted: se llama\nNosotros/as: nos llamamos\nVosotros/as: os llamáis\nEllos / Ellas / Ustedes: se llaman\n\nPretérito Perfecto Compuesto:\nYo: me he llamado\nTú: te has llamado\nÉl / Ella / Usted: se ha llamado\nNosotros/as: nos hemos llamado\nVosotros/as: os habéis llamado\nEllos / Ellas / Ustedes: se han llamado",
     "persian": "معنی: نام داشتن؛ نامیده شدن\n\nصرف در زمان حال:\nYo: me llamo — اسم من عماد است.\nTú: te llamas — اسم تو آنا است.\nÉl / Ella / Usted: se llama — اسم او کارلوس است.\nNosotros/as: nos llamamos — اسم ما عماد و عیسی است.\nVosotros/as: os llamáis — اسم شما پابلو و لوئیس است.\nEllos / Ellas / Ustedes: se llaman — اسم آن‌ها ماریا و آنا است.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: me he llamado — از کودکی اسم من عماد بوده است.\nTú: te has llamado — تمام عمر اسم تو آنا بوده است.\nÉl / Ella / Usted: se ha llamado — او از کودکی کارلوس نامیده شده است.\nNosotros/as: nos hemos llamado — ما سال‌ها خودمان را این‌طور نامیده‌ایم.\nVosotros/as: os habéis llamado — شما از کودکی یکدیگر را دوست نامیده‌اید.\nEllos / Ellas / Ustedes: se han llamado — آن‌ها خودشان را ماریا و آنا نامیده‌اند.",
-    "example": "نمونه‌های زمان حال:\n1. Yo me llamo Emad.\n2. Tú te llamas Ana.\n3. Él se llama Carlos.\n4. Nosotros nos llamamos Emad y Aisa.\n5. Vosotros os llamáis Pablo y Luis.\n6. Ellas se llaman María y Ana.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo me he llamado Emad desde niño.\n2. Tú te has llamado Ana toda la vida.\n3. Él se ha llamado Carlos desde pequeño.\n4. Nosotros nos hemos llamado así durante años.\n5. Vosotros os habéis llamado amigos desde niños.\n6. Ellas se han llamado María y Ana.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. اسم من عماد است.\n2. اسم تو آنا است.\n3. اسم او کارلوس است.\n4. اسم ما عماد و عیسی است.\n5. اسم شما پابلو و لوئیس است.\n6. اسم آن‌ها ماریا و آنا است.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. از کودکی اسم من عماد بوده است.\n2. تمام عمر اسم تو آنا بوده است.\n3. او از کودکی کارلوس نامیده شده است.\n4. ما سال‌ها خودمان را این‌طور نامیده‌ایم.\n5. شما از کودکی یکدیگر را دوست نامیده‌اید.\n6. آن‌ها خودشان را ماریا و آنا نامیده‌اند."
+    "example": "نمونه‌های زمان حال:\n1. Yo me llamo Ana.\n2. Tú te llamas Carlos.\n3. Él se llama Pablo.\n4. Nosotros nos llamamos amigos.\n5. Vosotros os llamáis compañeros.\n6. Ellas se llaman María y Laura.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo me he llamado Ana desde niña.\n2. Tú te has llamado Carlos toda la vida.\n3. Él se ha llamado Pablo desde pequeño.\n4. Nosotros nos hemos llamado amigos durante años.\n5. Vosotros os habéis llamado compañeros desde el primer día.\n6. Ellas se han llamado María y Laura.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. اسم من آنا است.\n2. اسم تو کارلوس است.\n3. اسم او پابلو است.\n4. ما خودمان را دوست نامیده‌ایم.\n5. شما خودتان را همکار نامیده‌اید.\n6. اسم آن‌ها ماریا و لائورا است.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. از کودکی اسم من آنا بوده است.\n2. تمام عمر اسم تو کارلوس بوده است.\n3. او از کودکی پابلو نامیده شده است.\n4. ما سال‌ها خودمان را دوست نامیده‌ایم.\n5. شما از روز اول خودتان را همکار نامیده‌اید.\n6. آن‌ها خودشان را ماریا و لائورا نامیده‌اند."
   },
   {
     "spanish": "un kilo y medio",
@@ -290,8 +290,8 @@
   {
     "spanish": "el lugar de origen",
     "persian": "محل اصلی؛ خاستگاه",
-    "example": "Madrid es mi lugar de origen.",
-    "example_persian": "مادرید محل اصلی من است."
+    "example": "Sevilla es su lugar de origen.",
+    "example_persian": "سِویا محل اصلی اوست."
   },
   {
     "spanish": "PREGUNTAR — پرسیدن\n\nPresente:\nYo: pregunto\nTú: preguntas\nÉl / Ella / Usted: pregunta\nNosotros/as: preguntamos\nVosotros/as: preguntáis\nEllos / Ellas / Ustedes: preguntan\n\nPretérito Perfecto Compuesto:\nYo: he preguntado\nTú: has preguntado\nÉl / Ella / Usted: ha preguntado\nNosotros/as: hemos preguntado\nVosotros/as: habéis preguntado\nEllos / Ellas / Ustedes: han preguntado",
@@ -494,14 +494,14 @@
   {
     "spanish": "el nombre",
     "persian": "نام",
-    "example": "Mi nombre es Emad.",
-    "example_persian": "اسم من عماد است."
+    "example": "El nombre aparece en el documento.",
+    "example_persian": "نام در مدرک آمده است."
   },
   {
     "spanish": "la construcción",
     "persian": "ساخت‌وساز",
-    "example": "Mi hermano trabaja en construcción.",
-    "example_persian": "برادرم در ساخت‌وساز کار می‌کند."
+    "example": "La construcción de edificios requiere tiempo.",
+    "example_persian": "ساخت‌وساز ساختمان‌ها به زمان نیاز دارد."
   },
   {
     "spanish": "organizar",
@@ -530,8 +530,8 @@
   {
     "spanish": "el apellido",
     "persian": "نام خانوادگی",
-    "example": "Mi apellido es Badrian.",
-    "example_persian": "نام خانوادگی من بدریان است."
+    "example": "Escribe tu apellido en el formulario.",
+    "example_persian": "نام خانوادگی‌ات را در فرم بنویس."
   },
   {
     "spanish": "el taco",
@@ -614,8 +614,8 @@
   {
     "spanish": "encantado/a",
     "persian": "خوشوقتم",
-    "example": "Encantado, soy Emad.",
-    "example_persian": "خوشوقتم، من عماد هستم."
+    "example": "Encantada, soy Ana.",
+    "example_persian": "خوشوقتم، من آنا هستم."
   },
   {
     "spanish": "un millón",
@@ -788,8 +788,8 @@
   {
     "spanish": "el abogado/la abogada",
     "persian": "وکیل مرد/زن",
-    "example": "Mi padre es abogado.",
-    "example_persian": "پدرم وکیل است."
+    "example": "El abogado trabaja en un despacho.",
+    "example_persian": "وکیل در یک دفتر کار می‌کند."
   },
   {
     "spanish": "TENER — داشتن\n\nPresente:\nYo: tengo\nTú: tienes\nÉl / Ella / Usted: tiene\nNosotros/as: tenemos\nVosotros/as: tenéis\nEllos / Ellas / Ustedes: tienen\n\nPretérito Perfecto Compuesto:\nYo: he tenido\nTú: has tenido\nÉl / Ella / Usted: ha tenido\nNosotros/as: hemos tenido\nVosotros/as: habéis tenido\nEllos / Ellas / Ustedes: han tenido",
@@ -842,8 +842,8 @@
   {
     "spanish": "estar",
     "persian": "بودن؛ قرار داشتن",
-    "example": "Estoy en Madrid.",
-    "example_persian": "در مادرید هستم."
+    "example": "Estoy en el museo.",
+    "example_persian": "من در موزه هستم."
   },
   {
     "spanish": "quinientos/as",
@@ -902,8 +902,8 @@
   {
     "spanish": "VIVIR — زندگی کردن؛ سکونت داشتن\n\nPresente:\nYo: vivo\nTú: vives\nÉl / Ella / Usted: vive\nNosotros/as: vivimos\nVosotros/as: vivís\nEllos / Ellas / Ustedes: viven\n\nPretérito Perfecto Compuesto:\nYo: he vivido\nTú: has vivido\nÉl / Ella / Usted: ha vivido\nNosotros/as: hemos vivido\nVosotros/as: habéis vivido\nEllos / Ellas / Ustedes: han vivido",
     "persian": "معنی: زندگی کردن؛ سکونت داشتن\n\nصرف در زمان حال:\nYo: vivo — من در تهران زندگی می‌کنم.\nTú: vives — تو در مادرید زندگی می‌کنی.\nÉl / Ella / Usted: vive — او در اسپانیا زندگی می‌کند.\nNosotros/as: vivimos — ما در ایران زندگی می‌کنیم.\nVosotros/as: vivís — شما در بیلبائو زندگی می‌کنید.\nEllos / Ellas / Ustedes: viven — آن‌ها در بوئنوس آیرس زندگی می‌کنند.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he vivido — من در تهران زندگی کرده‌ام.\nTú: has vivido — تو در مادرید زندگی کرده‌ای.\nÉl / Ella / Usted: ha vivido — او در اسپانیا زندگی کرده است.\nNosotros/as: hemos vivido — ما در ایران زندگی کرده‌ایم.\nVosotros/as: habéis vivido — شما در بیلبائو زندگی کرده‌اید.\nEllos / Ellas / Ustedes: han vivido — آن‌ها در بوئنوس آیرس زندگی کرده‌اند.",
-    "example": "نمونه‌های زمان حال:\n1. Yo vivo en Teherán.\n2. Tú vives en Madrid.\n3. Ella vive en España.\n4. Nosotros vivimos en Irán.\n5. Vosotros vivís en Bilbao.\n6. Ellos viven en Buenos Aires.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he vivido en Teherán.\n2. Tú has vivido en Madrid.\n3. Ella ha vivido en España.\n4. Nosotros hemos vivido en Irán.\n5. Vosotros habéis vivido en Bilbao.\n6. Ellos han vivido en Buenos Aires.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من در تهران زندگی می‌کنم.\n2. تو در مادرید زندگی می‌کنی.\n3. او در اسپانیا زندگی می‌کند.\n4. ما در ایران زندگی می‌کنیم.\n5. شما در بیلبائو زندگی می‌کنید.\n6. آن‌ها در بوئنوس آیرس زندگی می‌کنند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من در تهران زندگی کرده‌ام.\n2. تو در مادرید زندگی کرده‌ای.\n3. او در اسپانیا زندگی کرده است.\n4. ما در ایران زندگی کرده‌ایم.\n5. شما در بیلبائو زندگی کرده‌اید.\n6. آن‌ها در بوئنوس آیرس زندگی کرده‌اند."
+    "example": "نمونه‌های زمان حال:\n1. Yo vivo en una ciudad pequeña.\n2. Tú vives cerca del centro.\n3. Ella vive en España.\n4. Nosotros vivimos en una casa grande.\n5. Vosotros vivís en Bilbao.\n6. Ellos viven en Buenos Aires.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he vivido en una ciudad pequeña.\n2. Tú has vivido cerca del centro.\n3. Ella ha vivido en España.\n4. Nosotros hemos vivido en una casa grande.\n5. Vosotros habéis vivido en Bilbao.\n6. Ellos han vivido en Buenos Aires.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من در یک شهر کوچک زندگی می‌کنم.\n2. تو نزدیک مرکز شهر زندگی می‌کنی.\n3. او در اسپانیا زندگی می‌کند.\n4. ما در یک خانهٔ بزرگ زندگی می‌کنیم.\n5. شما در بیلبائو زندگی می‌کنید.\n6. آن‌ها در بوئنوس آیرس زندگی می‌کنند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من در یک شهر کوچک زندگی کرده‌ام.\n2. تو نزدیک مرکز شهر زندگی کرده‌ای.\n3. او در اسپانیا زندگی کرده است.\n4. ما در یک خانهٔ بزرگ زندگی کرده‌ایم.\n5. شما در بیلبائو زندگی کرده‌اید.\n6. آن‌ها در بوئنوس آیرس زندگی کرده‌اند."
   },
   {
     "spanish": "diverso/a",
@@ -998,8 +998,8 @@
   {
     "spanish": "VENIR — آمدن\nYo: vengo\nTú: vienes\nÉl / Ella / Usted: viene\nNosotros/as: venimos\nVosotros/as: venís\nEllos / Ellas / Ustedes: vienen",
     "persian": "صرف در زمان حال:\nYo: vengo — من می‌آیم\nTú: vienes — تو می‌آیی\nÉl / Ella / Usted: viene — او می‌آید\nNosotros/as: venimos — ما می‌آییم\nVosotros/as: venís — شما می‌آیید\nEllos / Ellas / Ustedes: vienen — آن‌ها می‌آیند",
-    "example": "1. Yo vengo de Irán.\n2. Tú vienes a mi casa.\n3. Ella viene de Madrid.\n4. Nosotros venimos en coche.\n5. Vosotros venís a clase.\n6. Ellos vienen mañana.",
-    "example_persian": "1. من از ایران می‌آیم.\n2. تو به خانهٔ من می‌آیی.\n3. او از مادرید می‌آید.\n4. ما با ماشین می‌آییم.\n5. شما به کلاس می‌آیید.\n6. آن‌ها فردا می‌آیند."
+    "example": "1. Yo vengo de España.\n2. Tú vienes a la escuela.\n3. Ella viene de Sevilla.\n4. Nosotros venimos en coche.\n5. Vosotros venís a clase.\n6. Ellos vienen mañana.",
+    "example_persian": "1. من از اسپانیا می‌آیم.\n2. تو به مدرسه می‌آیی.\n3. او از سِویا می‌آید.\n4. ما با ماشین می‌آییم.\n5. شما به کلاس می‌آیید.\n6. آن‌ها فردا می‌آیند."
   },
   {
     "spanish": "ESTUDIAR — درس خواندن؛ مطالعه کردن\n\nPresente:\nYo: estudio\nTú: estudias\nÉl / Ella / Usted: estudia\nNosotros/as: estudiamos\nVosotros/as: estudiáis\nEllos / Ellas / Ustedes: estudian\n\nPretérito Perfecto Compuesto:\nYo: he estudiado\nTú: has estudiado\nÉl / Ella / Usted: ha estudiado\nNosotros/as: hemos estudiado\nVosotros/as: habéis estudiado\nEllos / Ellas / Ustedes: han estudiado",
@@ -1112,8 +1112,8 @@
   {
     "spanish": "SER — بودن؛ برای هویت، ملیت و ویژگی‌ها\n\nPresente:\nYo: soy\nTú: eres\nÉl / Ella / Usted: es\nNosotros/as: somos\nVosotros/as: sois\nEllos / Ellas / Ustedes: son\n\nPretérito Perfecto Compuesto:\nYo: he sido\nTú: has sido\nÉl / Ella / Usted: ha sido\nNosotros/as: hemos sido\nVosotros/as: habéis sido\nEllos / Ellas / Ustedes: han sido",
     "persian": "معنی: بودن؛ برای هویت، ملیت و ویژگی‌ها\n\nصرف در زمان حال:\nYo: soy — من ایرانی هستم.\nTú: eres — تو دانش‌آموز یا دانشجو هستی.\nÉl / Ella / Usted: es — او معلم است.\nNosotros/as: somos — ما دوست هستیم.\nVosotros/as: sois — شما اسپانیایی هستید.\nEllos / Ellas / Ustedes: son — آن‌ها خوش‌برخورد هستند.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he sido — من دانشجو بوده‌ام.\nTú: has sido — تو بسیار مهربان بوده‌ای.\nÉl / Ella / Usted: ha sido — او معلم بوده است.\nNosotros/as: hemos sido — ما سال‌ها دوست بوده‌ایم.\nVosotros/as: habéis sido — شما بسیار صبور بوده‌اید.\nEllos / Ellas / Ustedes: han sido — آن‌ها بسیار خوش‌برخورد بوده‌اند.",
-    "example": "نمونه‌های زمان حال:\n1. Yo soy iraní.\n2. Tú eres estudiante.\n3. Él es profesor.\n4. Nosotros somos amigos.\n5. Vosotros sois españoles.\n6. Ellos son simpáticos.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he sido estudiante.\n2. Tú has sido muy amable.\n3. Él ha sido profesor.\n4. Nosotros hemos sido amigos durante años.\n5. Vosotros habéis sido muy pacientes.\n6. Ellos han sido muy simpáticos.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من ایرانی هستم.\n2. تو دانش‌آموز یا دانشجو هستی.\n3. او معلم است.\n4. ما دوست هستیم.\n5. شما اسپانیایی هستید.\n6. آن‌ها خوش‌برخورد هستند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من دانشجو بوده‌ام.\n2. تو بسیار مهربان بوده‌ای.\n3. او معلم بوده است.\n4. ما سال‌ها دوست بوده‌ایم.\n5. شما بسیار صبور بوده‌اید.\n6. آن‌ها بسیار خوش‌برخورد بوده‌اند."
+    "example": "نمونه‌های زمان حال:\n1. Yo soy estudiante.\n2. Tú eres profesor.\n3. Él es médico.\n4. Nosotros somos amigos.\n5. Vosotros sois españoles.\n6. Ellos son simpáticos.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he sido estudiante.\n2. Tú has sido muy amable.\n3. Él ha sido profesor.\n4. Nosotros hemos sido amigos durante años.\n5. Vosotros habéis sido muy pacientes.\n6. Ellos han sido muy simpáticos.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من دانشجو هستم.\n2. تو معلم هستی.\n3. او پزشک است.\n4. ما دوست هستیم.\n5. شما اسپانیایی هستید.\n6. آن‌ها خوش‌برخورد هستند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من دانشجو بوده‌ام.\n2. تو بسیار مهربان بوده‌ای.\n3. او معلم بوده است.\n4. ما سال‌ها دوست بوده‌ایم.\n5. شما بسیار صبور بوده‌اید.\n6. آن‌ها بسیار خوش‌برخورد بوده‌اند."
   },
   {
     "spanish": "el cantante/la cantante",
@@ -1172,8 +1172,8 @@
   {
     "spanish": "la chocolatería",
     "persian": "شکلات‌فروشی؛ کافهٔ شکلات",
-    "example": "Hay una chocolatería en Madrid.",
-    "example_persian": "در مادرید یک شکلات‌فروشی/کافهٔ شکلات هست."
+    "example": "Hay una chocolatería cerca de la plaza.",
+    "example_persian": "نزدیک میدان یک شکلات‌فروشی وجود دارد."
   },
   {
     "spanish": "el queso",
@@ -1280,8 +1280,8 @@
   {
     "spanish": "soy",
     "persian": "هستم؛ صرف اول مفرد ser",
-    "example": "Soy Emad.",
-    "example_persian": "من عماد هستم."
+    "example": "Soy estudiante.",
+    "example_persian": "من دانشجو هستم."
   },
   {
     "spanish": "comparar",
@@ -1316,8 +1316,8 @@
   {
     "spanish": "DECIR — گفتن\n\nPresente:\nYo: digo\nTú: dices\nÉl / Ella / Usted: dice\nNosotros/as: decimos\nVosotros/as: decís\nEllos / Ellas / Ustedes: dicen\n\nPretérito Perfecto Compuesto:\nYo: he dicho\nTú: has dicho\nÉl / Ella / Usted: ha dicho\nNosotros/as: hemos dicho\nVosotros/as: habéis dicho\nEllos / Ellas / Ustedes: han dicho",
     "persian": "معنی: گفتن\n\nصرف در زمان حال:\nYo: digo — من می‌گویم اسمم را.\nTú: dices — تو می‌گویی اسمم را.\nÉl / Ella / Usted: dice — او می‌گوید اسمم را.\nNosotros/as: decimos — ما می‌گوییم اسمم را.\nVosotros/as: decís — شما می‌گویید اسمم را.\nEllos / Ellas / Ustedes: dicen — آن‌ها می‌گویند اسمم را.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he dicho — من گفته‌ام اسمم را.\nTú: has dicho — تو گفته‌ای اسمم را.\nÉl / Ella / Usted: ha dicho — او گفته است اسمم را.\nNosotros/as: hemos dicho — ما گفته‌ایم اسمم را.\nVosotros/as: habéis dicho — شما گفته‌اید اسمم را.\nEllos / Ellas / Ustedes: han dicho — آن‌ها گفته‌اند اسمم را.",
-    "example": "نمونه‌های زمان حال:\n1. Yo digo mi nombre.\n2. Tú dices mi nombre.\n3. Él dice mi nombre.\n4. Nosotros decimos mi nombre.\n5. Vosotros decís mi nombre.\n6. Ellos dicen mi nombre.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he dicho mi nombre.\n2. Tú has dicho mi nombre.\n3. Él ha dicho mi nombre.\n4. Nosotros hemos dicho mi nombre.\n5. Vosotros habéis dicho mi nombre.\n6. Ellos han dicho mi nombre.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من می‌گویم اسمم را.\n2. تو می‌گویی اسمم را.\n3. او می‌گوید اسمم را.\n4. ما می‌گوییم اسمم را.\n5. شما می‌گویید اسمم را.\n6. آن‌ها می‌گویند اسمم را.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من گفته‌ام اسمم را.\n2. تو گفته‌ای اسمم را.\n3. او گفته است اسمم را.\n4. ما گفته‌ایم اسمم را.\n5. شما گفته‌اید اسمم را.\n6. آن‌ها گفته‌اند اسمم را."
+    "example": "نمونه‌های زمان حال:\n1. Yo digo una palabra.\n2. Tú dices una frase.\n3. Él dice la verdad.\n4. Nosotros decimos lo mismo.\n5. Vosotros decís vuestro nombre.\n6. Ellos dicen que sí.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he dicho una palabra.\n2. Tú has dicho una frase.\n3. Él ha dicho la verdad.\n4. Nosotros hemos dicho lo mismo.\n5. Vosotros habéis dicho vuestro nombre.\n6. Ellos han dicho que sí.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من یک کلمه می‌گویم.\n2. تو یک جمله می‌گویی.\n3. او حقیقت را می‌گوید.\n4. ما همان را می‌گوییم.\n5. شما نام خودتان را می‌گویید.\n6. آن‌ها می‌گویند بله.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من یک کلمه گفته‌ام.\n2. تو یک جمله گفته‌ای.\n3. او حقیقت را گفته است.\n4. ما همان را گفته‌ایم.\n5. شما نام خودتان را گفته‌اید.\n6. آن‌ها گفته‌اند بله."
   },
   {
     "spanish": "pesimista",
@@ -1382,8 +1382,8 @@
   {
     "spanish": "la ama de casa",
     "persian": "خانه‌دار (زن)",
-    "example": "Mi madre es ama de casa.",
-    "example_persian": "مادرم خانه‌دار است."
+    "example": "Mi madre prepara la cena.",
+    "example_persian": "مادرم شام آماده می‌کند."
   },
   {
     "spanish": "destacar",
@@ -1424,8 +1424,8 @@
   {
     "spanish": "pasar por",
     "persian": "از جایی عبور کردن",
-    "example": "El tren pasa por Madrid.",
-    "example_persian": "قطار از مادرید عبور می‌کند."
+    "example": "El tren pasa por el túnel.",
+    "example_persian": "قطار از تونل عبور می‌کند."
   },
   {
     "spanish": "pagar",
@@ -1466,8 +1466,8 @@
   {
     "spanish": "TRABAJAR — کار کردن\n\nPresente:\nYo: trabajo\nTú: trabajas\nÉl / Ella / Usted: trabaja\nNosotros/as: trabajamos\nVosotros/as: trabajáis\nEllos / Ellas / Ustedes: trabajan\n\nPretérito Perfecto Compuesto:\nYo: he trabajado\nTú: has trabajado\nÉl / Ella / Usted: ha trabajado\nNosotros/as: hemos trabajado\nVosotros/as: habéis trabajado\nEllos / Ellas / Ustedes: han trabajado",
     "persian": "معنی: کار کردن\n\nصرف در زمان حال:\nYo: trabajo — من در یک مغازه کار.\nTú: trabajas — تو در خانه کار می‌کنی.\nÉl / Ella / Usted: trabaja — او در مادرید کار می‌کند.\nNosotros/as: trabajamos — ما با هم کار می‌کنیم.\nVosotros/as: trabajáis — شما صبح‌ها کار می‌کنید.\nEllos / Ellas / Ustedes: trabajan — آن‌ها در یک رستوران کار می‌کنند.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he trabajado — من امروز کار کرده‌ام.\nTú: has trabajado — تو زیاد کار کرده‌ای.\nÉl / Ella / Usted: ha trabajado — او در مادرید کار کرده است.\nNosotros/as: hemos trabajado — ما با هم کار کرده‌ایم.\nVosotros/as: habéis trabajado — شما صبح کار کرده‌اید.\nEllos / Ellas / Ustedes: han trabajado — آن‌ها در یک رستوران کار کرده‌اند.",
-    "example": "نمونه‌های زمان حال:\n1. Yo trabajo en una tienda.\n2. Tú trabajas en casa.\n3. Él trabaja en Madrid.\n4. Nosotros trabajamos juntos.\n5. Vosotros trabajáis por la mañana.\n6. Ellos trabajan en un restaurante.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he trabajado hoy.\n2. Tú has trabajado mucho.\n3. Él ha trabajado en Madrid.\n4. Nosotros hemos trabajado juntos.\n5. Vosotros habéis trabajado por la mañana.\n6. Ellos han trabajado en un restaurante.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من در یک مغازه کار می‌کنم.\n2. تو در خانه کار می‌کنی.\n3. او در مادرید کار می‌کند.\n4. ما با هم کار می‌کنیم.\n5. شما صبح‌ها کار می‌کنید.\n6. آن‌ها در یک رستوران کار می‌کنند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من امروز کار کرده‌ام.\n2. تو زیاد کار کرده‌ای.\n3. او در مادرید کار کرده است.\n4. ما با هم کار کرده‌ایم.\n5. شما صبح کار کرده‌اید.\n6. آن‌ها در یک رستوران کار کرده‌اند."
+    "example": "نمونه‌های زمان حال:\n1. Yo trabajo en una tienda.\n2. Tú trabajas en casa.\n3. Él trabaja en una oficina.\n4. Nosotros trabajamos juntos.\n5. Vosotros trabajáis por la mañana.\n6. Ellos trabajan en un restaurante.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he trabajado hoy.\n2. Tú has trabajado mucho.\n3. Él ha trabajado en una oficina.\n4. Nosotros hemos trabajado juntos.\n5. Vosotros habéis trabajado por la mañana.\n6. Ellos han trabajado en un restaurante.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من در یک مغازه کار می‌کنم.\n2. تو در خانه کار می‌کنی.\n3. او در یک اداره کار می‌کند.\n4. ما با هم کار می‌کنیم.\n5. شما صبح‌ها کار می‌کنید.\n6. آن‌ها در یک رستوران کار می‌کنند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من امروز کار کرده‌ام.\n2. تو زیاد کار کرده‌ای.\n3. او در یک اداره کار کرده است.\n4. ما با هم کار کرده‌ایم.\n5. شما صبح کار کرده‌اید.\n6. آن‌ها در یک رستوران کار کرده‌اند."
   },
   {
     "spanish": "la tortilla",
@@ -1598,8 +1598,8 @@
   {
     "spanish": "la madre",
     "persian": "مادر",
-    "example": "Mi madre se llama Mahbouba.",
-    "example_persian": "اسم مادرم محبوبه است."
+    "example": "Mi madre trabaja en una escuela.",
+    "example_persian": "مادرم در یک مدرسه کار می‌کند."
   },
   {
     "spanish": "el vino",
@@ -1946,8 +1946,8 @@
   {
     "spanish": "IR — رفتن\nYo: voy\nTú: vas\nÉl / Ella / Usted: va\nNosotros/as: vamos\nVosotros/as: vais\nEllos / Ellas / Ustedes: van",
     "persian": "صرف در زمان حال:\nYo: voy — من می‌روم\nTú: vas — تو می‌روی\nÉl / Ella / Usted: va — او می‌رود\nNosotros/as: vamos — ما می‌رویم\nVosotros/as: vais — شما می‌روید\nEllos / Ellas / Ustedes: van — آن‌ها می‌روند",
-    "example": "1. Yo voy al supermercado.\n2. Tú vas al trabajo.\n3. Ella va a la escuela.\n4. Nosotros vamos al parque.\n5. Vosotros vais a Madrid.\n6. Ellos van al restaurante.",
-    "example_persian": "1. من به سوپرمارکت می‌روم.\n2. تو به محل کار می‌روی.\n3. او به مدرسه می‌رود.\n4. ما به پارک می‌رویم.\n5. شما به مادرید می‌روید.\n6. آن‌ها به رستوران می‌روند."
+    "example": "1. Yo voy al supermercado.\n2. Tú vas al trabajo.\n3. Ella va a la escuela.\n4. Nosotros vamos al parque.\n5. Vosotros vais al cine.\n6. Ellos van al restaurante.",
+    "example_persian": "1. من به سوپرمارکت می‌روم.\n2. تو به محل کار می‌روی.\n3. او به مدرسه می‌رود.\n4. ما به پارک می‌رویم.\n5. شما به سینما می‌روید.\n6. آن‌ها به رستوران می‌روند."
   },
   {
     "spanish": "la tradición",
@@ -2012,14 +2012,14 @@
   {
     "spanish": "la profesora de turco",
     "persian": "معلم زبان ترکی",
-    "example": "Mi esposa es profesora de turco.",
-    "example_persian": "همسرم معلم زبان ترکی است."
+    "example": "La profesora enseña turco en una academia.",
+    "example_persian": "معلم در یک آموزشگاه زبان ترکی تدریس می‌کند."
   },
   {
     "spanish": "mayor",
     "persian": "مسن‌تر؛ بزرگ‌تر",
-    "example": "Mi padre es mayor que mi tío.",
-    "example_persian": "پدرم از عمویم بزرگ‌تر است."
+    "example": "Mi tío es mayor que mi primo.",
+    "example_persian": "عمویم از پسرعمویم بزرگ‌تر است."
   },
   {
     "spanish": "mexicano/a",
@@ -2162,8 +2162,8 @@
   {
     "spanish": "ESCRIBIR — نوشتن\n\nPresente:\nYo: escribo\nTú: escribes\nÉl / Ella / Usted: escribe\nNosotros/as: escribimos\nVosotros/as: escribís\nEllos / Ellas / Ustedes: escriben\n\nPretérito Perfecto Compuesto:\nYo: he escrito\nTú: has escrito\nÉl / Ella / Usted: ha escrito\nNosotros/as: hemos escrito\nVosotros/as: habéis escrito\nEllos / Ellas / Ustedes: han escrito",
     "persian": "معنی: نوشتن\n\nصرف در زمان حال:\nYo: escribo — من می‌نویسم اسمم را.\nTú: escribes — تو می‌نویسی اسمم را.\nÉl / Ella / Usted: escribe — او می‌نویسد اسمم را.\nNosotros/as: escribimos — ما می‌نویسیم اسمم را.\nVosotros/as: escribís — شما می‌نویسید اسمم را.\nEllos / Ellas / Ustedes: escriben — آن‌ها می‌نویسند اسمم را.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he escrito — من نوشته‌ام اسمم را.\nTú: has escrito — تو نوشته‌ای اسمم را.\nÉl / Ella / Usted: ha escrito — او نوشته است اسمم را.\nNosotros/as: hemos escrito — ما نوشته‌ایم اسمم را.\nVosotros/as: habéis escrito — شما نوشته‌اید اسمم را.\nEllos / Ellas / Ustedes: han escrito — آن‌ها نوشته‌اند اسمم را.",
-    "example": "نمونه‌های زمان حال:\n1. Yo escribo mi nombre.\n2. Tú escribes mi nombre.\n3. Él escribe mi nombre.\n4. Nosotros escribimos mi nombre.\n5. Vosotros escribís mi nombre.\n6. Ellos escriben mi nombre.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he escrito mi nombre.\n2. Tú has escrito mi nombre.\n3. Él ha escrito mi nombre.\n4. Nosotros hemos escrito mi nombre.\n5. Vosotros habéis escrito mi nombre.\n6. Ellos han escrito mi nombre.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من می‌نویسم اسمم را.\n2. تو می‌نویسی اسمم را.\n3. او می‌نویسد اسمم را.\n4. ما می‌نویسیم اسمم را.\n5. شما می‌نویسید اسمم را.\n6. آن‌ها می‌نویسند اسمم را.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من نوشته‌ام اسمم را.\n2. تو نوشته‌ای اسمم را.\n3. او نوشته است اسمم را.\n4. ما نوشته‌ایم اسمم را.\n5. شما نوشته‌اید اسمم را.\n6. آن‌ها نوشته‌اند اسمم را."
+    "example": "نمونه‌های زمان حال:\n1. Yo escribo una carta.\n2. Tú escribes una frase.\n3. Él escribe un correo.\n4. Nosotros escribimos una historia.\n5. Vosotros escribís una nota.\n6. Ellos escriben un libro.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he escrito una carta.\n2. Tú has escrito una frase.\n3. Él ha escrito un correo.\n4. Nosotros hemos escrito una historia.\n5. Vosotros habéis escrito una nota.\n6. Ellos han escrito un libro.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من یک نامه می‌نویسم.\n2. تو یک جمله می‌نویسی.\n3. او یک ایمیل می‌نویسد.\n4. ما یک داستان می‌نویسیم.\n5. شما یک یادداشت می‌نویسید.\n6. آن‌ها یک کتاب می‌نویسند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من یک نامه نوشته‌ام.\n2. تو یک جمله نوشته‌ای.\n3. او یک ایمیل نوشته است.\n4. ما یک داستان نوشته‌ایم.\n5. شما یک یادداشت نوشته‌اید.\n6. آن‌ها یک کتاب نوشته‌اند."
   },
   {
     "spanish": "ESCRIBIR — نوشتن\nYo: escribo\nTú: escribes\nÉl / Ella / Usted: escribe\nNosotros/as: escribimos\nVosotros/as: escribís\nEllos / Ellas / Ustedes: escriben",
@@ -2288,8 +2288,8 @@
   {
     "spanish": "joven",
     "persian": "جوان",
-    "example": "Mi hermano es joven.",
-    "example_persian": "برادرم جوان است."
+    "example": "Mi primo es joven.",
+    "example_persian": "پسرعمویم جوان است."
   },
   {
     "spanish": "falso/a",
@@ -2366,8 +2366,8 @@
   {
     "spanish": "¿verdad?",
     "persian": "درسته؟؛ مگر نه؟",
-    "example": "Eres de Madrid, ¿verdad?",
-    "example_persian": "اهل مادریدی، درسته؟"
+    "example": "Eres de España, ¿verdad?",
+    "example_persian": "اهل اسپانیا هستی، درسته؟"
   },
   {
     "spanish": "la información",
@@ -2396,8 +2396,8 @@
   {
     "spanish": "la capital",
     "persian": "پایتخت",
-    "example": "Madrid es la capital de España.",
-    "example_persian": "مادرید پایتخت اسپانیاست."
+    "example": "Sevilla es una ciudad de España.",
+    "example_persian": "سِویا شهری در اسپانیاست."
   },
   {
     "spanish": "anotar",
@@ -2654,8 +2654,8 @@
   {
     "spanish": "el pollo al ajillo",
     "persian": "مرغ با سیر",
-    "example": "Mi padre prepara pollo al ajillo.",
-    "example_persian": "پدرم مرغ با سیر درست می‌کند."
+    "example": "El restaurante prepara pollo al ajillo.",
+    "example_persian": "رستوران مرغ با سیر آماده می‌کند."
   },
   {
     "spanish": "el pulpo a la gallega",
@@ -3836,8 +3836,8 @@
   {
     "spanish": "el coche",
     "persian": "ماشین؛ خودرو",
-    "example": "Mi padre va al trabajo en coche.",
-    "example_persian": "پدرم با ماشین به محل کار می‌رود."
+    "example": "El trabajador va al trabajo en coche.",
+    "example_persian": "کارمند با ماشین به محل کار می‌رود."
   },
   {
     "spanish": "el taxi",
@@ -5108,8 +5108,8 @@
   {
     "spanish": "el destino",
     "persian": "مقصد",
-    "example": "Madrid es nuestro destino.",
-    "example_persian": "مادرید مقصد ماست."
+    "example": "Sevilla es un destino turístico popular.",
+    "example_persian": "سِویا یک مقصد گردشگری محبوب است."
   },
   {
     "spanish": "el camino",
@@ -6110,8 +6110,8 @@
   {
     "spanish": "Madrid",
     "persian": "مادرید",
-    "example": "Madrid es la capital de España.",
-    "example_persian": "مادرید پایتخت اسپانیاست."
+    "example": "Sevilla es una ciudad de España.",
+    "example_persian": "سِویا شهری در اسپانیاست."
   },
   {
     "spanish": "Medellín",
@@ -6920,8 +6920,8 @@
   {
     "spanish": "PASAR — عبور کردن؛ گذراندن؛ اتفاق افتادن\n\nPresente:\nYo: paso\nTú: pasas\nÉl / Ella / Usted: pasa\nNosotros/as: pasamos\nVosotros/as: pasáis\nEllos / Ellas / Ustedes: pasan\n\nPretérito Perfecto Compuesto:\nYo: he pasado\nTú: has pasado\nÉl / Ella / Usted: ha pasado\nNosotros/as: hemos pasado\nVosotros/as: habéis pasado\nEllos / Ellas / Ustedes: han pasado",
     "persian": "معنی: عبور کردن؛ گذراندن؛ اتفاق افتادن\n\nصرف در زمان حال:\nYo: paso — من از پارک عبور می‌کنم.\nTú: pasas — تو از اینجا عبور می‌کنی.\nÉl / Ella / Usted: pasa — قطار از مادرید عبور می‌کند.\nNosotros/as: pasamos — ما از مرکز شهر عبور می‌کنیم.\nVosotros/as: pasáis — شما از شهر عبور می‌کنید.\nEllos / Ellas / Ustedes: pasan — آن‌ها از این خیابان عبور می‌کنند.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he pasado — من از پارک عبور کرده‌ام.\nTú: has pasado — تو از اینجا عبور کرده‌ای.\nÉl / Ella / Usted: ha pasado — قطار از مادرید عبور کرده است.\nNosotros/as: hemos pasado — ما از مرکز شهر عبور کرده‌ایم.\nVosotros/as: habéis pasado — شما از شهر عبور کرده‌اید.\nEllos / Ellas / Ustedes: han pasado — آن‌ها از این خیابان عبور کرده‌اند.",
-    "example": "نمونه‌های زمان حال:\n1. Yo paso por el parque.\n2. Tú pasas por aquí.\n3. El tren pasa por Madrid.\n4. Nosotros pasamos por el centro.\n5. Vosotros pasáis por la ciudad.\n6. Ellos pasan por esta calle.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he pasado por el parque.\n2. Tú has pasado por aquí.\n3. El tren ha pasado por Madrid.\n4. Nosotros hemos pasado por el centro.\n5. Vosotros habéis pasado por la ciudad.\n6. Ellos han pasado por esta calle.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من از پارک عبور می‌کنم.\n2. تو از اینجا عبور می‌کنی.\n3. قطار از مادرید عبور می‌کند.\n4. ما از مرکز شهر عبور می‌کنیم.\n5. شما از شهر عبور می‌کنید.\n6. آن‌ها از این خیابان عبور می‌کنند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من از پارک عبور کرده‌ام.\n2. تو از اینجا عبور کرده‌ای.\n3. قطار از مادرید عبور کرده است.\n4. ما از مرکز شهر عبور کرده‌ایم.\n5. شما از شهر عبور کرده‌اید.\n6. آن‌ها از این خیابان عبور کرده‌اند."
+    "example": "نمونه‌های زمان حال:\n1. Yo paso por el parque.\n2. Tú pasas por aquí.\n3. El tren pasa por el túnel.\n4. Nosotros pasamos por el centro.\n5. Vosotros pasáis por la ciudad.\n6. Ellos pasan por esta calle.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he pasado por el parque.\n2. Tú has pasado por aquí.\n3. El tren ha pasado por el túnel.\n4. Nosotros hemos pasado por el centro.\n5. Vosotros habéis pasado por la ciudad.\n6. Ellos han pasado por esta calle.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من از پارک عبور می‌کنم.\n2. تو از اینجا عبور می‌کنی.\n3. قطار از تونل عبور می‌کند.\n4. ما از مرکز شهر عبور می‌کنیم.\n5. شما از شهر عبور می‌کنید.\n6. آن‌ها از این خیابان عبور می‌کنند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من از پارک عبور کرده‌ام.\n2. تو از اینجا عبور کرده‌ای.\n3. قطار از تونل عبور کرده است.\n4. ما از مرکز شهر عبور کرده‌ایم.\n5. شما از شهر عبور کرده‌اید.\n6. آن‌ها از این خیابان عبور کرده‌اند."
   },
   {
     "spanish": "UNIR — وصل کردن؛ پیوند دادن\n\nPresente:\nYo: uno\nTú: unes\nÉl / Ella / Usted: une\nNosotros/as: unimos\nVosotros/as: unís\nEllos / Ellas / Ustedes: unen\n\nPretérito Perfecto Compuesto:\nYo: he unido\nTú: has unido\nÉl / Ella / Usted: ha unido\nNosotros/as: hemos unido\nVosotros/as: habéis unido\nEllos / Ellas / Ustedes: han unido",
@@ -6938,8 +6938,8 @@
   {
     "spanish": "CONOCER — شناختن؛ آشنا شدن با\n\nPresente:\nYo: conozco\nTú: conoces\nÉl / Ella / Usted: conoce\nNosotros/as: conocemos\nVosotros/as: conocéis\nEllos / Ellas / Ustedes: conocen\n\nPretérito Perfecto Compuesto:\nYo: he conocido\nTú: has conocido\nÉl / Ella / Usted: ha conocido\nNosotros/as: hemos conocido\nVosotros/as: habéis conocido\nEllos / Ellas / Ustedes: han conocido",
     "persian": "معنی: شناختن؛ آشنا شدن با\n\nصرف در زمان حال:\nYo: conozco — من مادرید را می‌شناسم.\nTú: conoces — تو آنا را می‌شناسی.\nÉl / Ella / Usted: conoce — او شهر را می‌شناسد.\nNosotros/as: conocemos — ما اسپانیا را می‌شناسیم.\nVosotros/as: conocéis — شما مکان‌های جدیدی را می‌شناسید.\nEllos / Ellas / Ustedes: conocen — آن‌ها فرهنگ‌های دیگری را می‌شناسند.\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he conocido — من امسال با مادرید آشنا شده‌ام.\nTú: has conocido — تو با آنا آشنا شده‌ای.\nÉl / Ella / Usted: ha conocido — او با شهر آشنا شده است.\nNosotros/as: hemos conocido — ما اسپانیا را شناخته‌ایم.\nVosotros/as: habéis conocido — شما مکان‌های جدیدی را دیده‌اید و شناخته‌اید.\nEllos / Ellas / Ustedes: han conocido — آن‌ها با فرهنگ‌های دیگری آشنا شده‌اند.",
-    "example": "نمونه‌های زمان حال:\n1. Yo conozco Madrid.\n2. Tú conoces a Ana.\n3. Ella conoce la ciudad.\n4. Nosotros conocemos España.\n5. Vosotros conocéis nuevos lugares.\n6. Ellos conocen otras culturas.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he conocido Madrid este año.\n2. Tú has conocido a Ana.\n3. Ella ha conocido la ciudad.\n4. Nosotros hemos conocido España.\n5. Vosotros habéis conocido nuevos lugares.\n6. Ellos han conocido otras culturas.",
-    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من مادرید را می‌شناسم.\n2. تو آنا را می‌شناسی.\n3. او شهر را می‌شناسد.\n4. ما اسپانیا را می‌شناسیم.\n5. شما مکان‌های جدیدی را می‌شناسید.\n6. آن‌ها فرهنگ‌های دیگری را می‌شناسند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من امسال با مادرید آشنا شده‌ام.\n2. تو با آنا آشنا شده‌ای.\n3. او با شهر آشنا شده است.\n4. ما اسپانیا را شناخته‌ایم.\n5. شما مکان‌های جدیدی را دیده‌اید و شناخته‌اید.\n6. آن‌ها با فرهنگ‌های دیگری آشنا شده‌اند."
+    "example": "نمونه‌های زمان حال:\n1. Yo conozco esta ciudad.\n2. Tú conoces a Ana.\n3. Ella conoce el barrio.\n4. Nosotros conocemos España.\n5. Vosotros conocéis nuevos lugares.\n6. Ellos conocen otras culturas.\n\nنمونه‌های گذشتهٔ کامل:\n1. Yo he conocido esta ciudad este año.\n2. Tú has conocido a Ana.\n3. Ella ha conocido el barrio.\n4. Nosotros hemos conocido España.\n5. Vosotros habéis conocido nuevos lugares.\n6. Ellos han conocido otras culturas.",
+    "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من این شهر را می‌شناسم.\n2. تو آنا را می‌شناسی.\n3. او محله را می‌شناسد.\n4. ما اسپانیا را می‌شناسیم.\n5. شما مکان‌های جدیدی را می‌شناسید.\n6. آن‌ها فرهنگ‌های دیگری را می‌شناسند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من امسال با این شهر آشنا شده‌ام.\n2. تو با آنا آشنا شده‌ای.\n3. او با محله آشنا شده است.\n4. ما اسپانیا را شناخته‌ایم.\n5. شما مکان‌های جدیدی را دیده‌اید و شناخته‌اید.\n6. آن‌ها با فرهنگ‌های دیگری آشنا شده‌اند."
   },
   {
     "spanish": "ANUNCIAR — اعلام کردن؛ آگهی کردن\n\nPresente:\nYo: anuncio\nTú: anuncias\nÉl / Ella / Usted: anuncia\nNosotros/as: anunciamos\nVosotros/as: anunciáis\nEllos / Ellas / Ustedes: anuncian\n\nPretérito Perfecto Compuesto:\nYo: he anunciado\nTú: has anunciado\nÉl / Ella / Usted: ha anunciado\nNosotros/as: hemos anunciado\nVosotros/as: habéis anunciado\nEllos / Ellas / Ustedes: han anunciado",
@@ -7250,8 +7250,8 @@
   {
     "spanish": "el despacho",
     "persian": "دفتر کار",
-    "example": "Mi padre trabaja en un despacho.",
-    "example_persian": "پدرم در یک دفتر کار می‌کند."
+    "example": "El abogado trabaja en un despacho.",
+    "example_persian": "وکیل در یک دفتر کار می‌کند."
   },
   {
     "spanish": "el teléfono móvil",
@@ -7268,8 +7268,8 @@
   {
     "spanish": "el lugar de residencia",
     "persian": "محل سکونت",
-    "example": "Madrid es mi lugar de residencia.",
-    "example_persian": "محل سکونتم مادرید است."
+    "example": "Sevilla es su lugar de residencia.",
+    "example_persian": "سِویا محل سکونت اوست."
   },
   {
     "spanish": "el hermano / la hermana",
@@ -7970,8 +7970,8 @@
   {
     "spanish": "el vino blanco",
     "persian": "شراب سفید",
-    "example": "Mi padre prefiere el vino blanco.",
-    "example_persian": "پدرم شراب سفید را ترجیح می‌دهد."
+    "example": "En el restaurante sirven vino blanco.",
+    "example_persian": "در رستوران شراب سفید سرو می‌کنند."
   },
   {
     "spanish": "la taza",
@@ -8138,8 +8138,8 @@
   {
     "spanish": "las afueras",
     "persian": "حومهٔ شهر",
-    "example": "Viven en las afueras de Madrid.",
-    "example_persian": "آن‌ها در حومهٔ مادرید زندگی می‌کنند."
+    "example": "Viven en las afueras de Sevilla.",
+    "example_persian": "آن‌ها در حومهٔ سِویا زندگی می‌کنند."
   },
   {
     "spanish": "el alquiler",
@@ -8378,8 +8378,8 @@
   {
     "spanish": "MUDARSE — اسباب‌کشی کردن؛ نقل مکان کردن",
     "persian": "معنی: اسباب‌کشی کردن؛ نقل مکان کردن\n\nPresente:\nYo: me mudo\nTú: te mudas\nÉl / Ella / Usted: se muda\nNosotros/as: nos mudamos\nVosotros/as: os mudáis\nEllos / Ellas / Ustedes: se mudan\n\nPretérito Perfecto Compuesto:\nYo: me he mudado\nTú: te has mudado\nÉl / Ella / Usted: se ha mudado\nNosotros/as: nos hemos mudado\nVosotros/as: os habéis mudado\nEllos / Ellas / Ustedes: se han mudado\n\nPretérito Indefinido:\nYo: me mudé\nTú: te mudaste\nÉl / Ella / Usted: se mudó\nNosotros/as: nos mudamos\nVosotros/as: os mudasteis\nEllos / Ellas / Ustedes: se mudaron",
-    "example": "مثال‌های Presente:\n1. Yo: me mudo a Madrid.\n2. Tú: te mudas a Madrid.\n3. Él / Ella / Usted: se muda a Madrid.\n4. Nosotros/as: nos mudamos a Madrid.\n5. Vosotros/as: os mudáis a Madrid.\n6. Ellos / Ellas / Ustedes: se mudan a Madrid.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he mudado a Madrid.\n2. Tú: te has mudado a Madrid.\n3. Él / Ella / Usted: se ha mudado a Madrid.\n4. Nosotros/as: nos hemos mudado a Madrid.\n5. Vosotros/as: os habéis mudado a Madrid.\n6. Ellos / Ellas / Ustedes: se han mudado a Madrid.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me mudé a Madrid ayer.\n2. Tú: te mudaste a Madrid ayer.\n3. Él / Ella / Usted: se mudó a Madrid ayer.\n4. Nosotros/as: nos mudamos a Madrid ayer.\n5. Vosotros/as: os mudasteis a Madrid ayer.\n6. Ellos / Ellas / Ustedes: se mudaron a Madrid ayer.",
-    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. به مادرید نقل مکان می‌کنم.\n2. به مادرید نقل مکان می‌کنی.\n3. به مادرید نقل مکان می‌کند.\n4. به مادرید نقل مکان می‌کنیم.\n5. به مادرید نقل مکان می‌کنید.\n6. به مادرید نقل مکان می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. به مادرید نقل مکان کردم.\n2. به مادرید نقل مکان کردی.\n3. به مادرید نقل مکان کرد.\n4. به مادرید نقل مکان کردیم.\n5. به مادرید نقل مکان کردید.\n6. به مادرید نقل مکان کردند."
+    "example": "مثال‌های Presente:\n1. Yo: me mudo a otra ciudad.\n2. Tú: te mudas a otra ciudad.\n3. Él / Ella / Usted: se muda a otra ciudad.\n4. Nosotros/as: nos mudamos a otra ciudad.\n5. Vosotros/as: os mudáis a otra ciudad.\n6. Ellos / Ellas / Ustedes: se mudan a otra ciudad.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he mudado a otra ciudad.\n2. Tú: te has mudado a otra ciudad.\n3. Él / Ella / Usted: se ha mudado a otra ciudad.\n4. Nosotros/as: nos hemos mudado a otra ciudad.\n5. Vosotros/as: os habéis mudado a otra ciudad.\n6. Ellos / Ellas / Ustedes: se han mudado a otra ciudad.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me mudé a otra ciudad el año pasado.\n2. Tú: te mudaste a otra ciudad el año pasado.\n3. Él / Ella / Usted: se mudó a otra ciudad el año pasado.\n4. Nosotros/as: nos mudamos a otra ciudad el año pasado.\n5. Vosotros/as: os mudasteis a otra ciudad el año pasado.\n6. Ellos / Ellas / Ustedes: se mudaron a otra ciudad el año pasado.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. من به شهر دیگری نقل مکان می‌کنم.\n2. تو به شهر دیگری نقل مکان می‌کنی.\n3. او به شهر دیگری نقل مکان می‌کند.\n4. ما به شهر دیگری نقل مکان می‌کنیم.\n5. شما به شهر دیگری نقل مکان می‌کنید.\n6. آن‌ها به شهر دیگری نقل مکان می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. من به شهر دیگری نقل مکان کرده‌ام.\n2. تو به شهر دیگری نقل مکان کرده‌ای.\n3. او به شهر دیگری نقل مکان کرده است.\n4. ما به شهر دیگری نقل مکان کرده‌ایم.\n5. شما به شهر دیگری نقل مکان کرده‌اید.\n6. آن‌ها به شهر دیگری نقل مکان کرده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. من سال گذشته به شهر دیگری نقل مکان کردم.\n2. تو سال گذشته به شهر دیگری نقل مکان کردی.\n3. او سال گذشته به شهر دیگری نقل مکان کرد.\n4. ما سال گذشته به شهر دیگری نقل مکان کردیم.\n5. شما سال گذشته به شهر دیگری نقل مکان کردید.\n6. آن‌ها سال گذشته به شهر دیگری نقل مکان کردند."
   },
   {
     "spanish": "NACER — متولد شدن؛ به دنیا آمدن",
