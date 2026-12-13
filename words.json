@@ -7852,5 +7852,599 @@
     "persian": "گرم بودن هوا",
     "example": "En agosto hace mucho calor.",
     "example_persian": "در اوت هوا خیلی گرم است."
+  },
+  {
+    "spanish": "el primer plato",
+    "persian": "غذای اول؛ پیش‌غذا",
+    "example": "El primer plato es una ensalada.",
+    "example_persian": "غذای اول یک سالاد است."
+  },
+  {
+    "spanish": "el segundo plato",
+    "persian": "غذای اصلی؛ غذای دوم",
+    "example": "El segundo plato es pescado.",
+    "example_persian": "غذای اصلی ماهی است."
+  },
+  {
+    "spanish": "el postre",
+    "persian": "دسر",
+    "example": "De postre quiero fruta.",
+    "example_persian": "برای دسر میوه می‌خواهم."
+  },
+  {
+    "spanish": "la ensalada mixta",
+    "persian": "سالاد مخلوط",
+    "example": "La ensalada mixta lleva tomate y lechuga.",
+    "example_persian": "سالاد مخلوط گوجه‌فرنگی و کاهو دارد."
+  },
+  {
+    "spanish": "el gazpacho",
+    "persian": "گاسپاچو؛ سوپ سرد اسپانیایی",
+    "example": "En verano tomo gazpacho.",
+    "example_persian": "در تابستان گاسپاچو می‌خورم."
+  },
+  {
+    "spanish": "el arroz a la cubana",
+    "persian": "برنج به سبک کوبایی",
+    "example": "El arroz a la cubana lleva tomate y huevo.",
+    "example_persian": "برنج به سبک کوبایی گوجه‌فرنگی و تخم‌مرغ دارد."
+  },
+  {
+    "spanish": "la sopa de verduras",
+    "persian": "سوپ سبزیجات",
+    "example": "Hoy preparo una sopa de verduras.",
+    "example_persian": "امروز سوپ سبزیجات آماده می‌کنم."
+  },
+  {
+    "spanish": "la merluza",
+    "persian": "ماهی هیک",
+    "example": "La merluza está muy buena.",
+    "example_persian": "ماهی هیک خیلی خوشمزه است."
+  },
+  {
+    "spanish": "la chuleta de cerdo",
+    "persian": "کوتلت گوشت خوک؛ دندهٔ خوک",
+    "example": "Pido una chuleta de cerdo.",
+    "example_persian": "یک دندهٔ خوک سفارش می‌دهم."
+  },
+  {
+    "spanish": "el salteado de verduras",
+    "persian": "سبزیجات تفت‌داده‌شده",
+    "example": "El salteado de verduras está caliente.",
+    "example_persian": "سبزیجات تفت‌داده‌شده داغ هستند."
+  },
+  {
+    "spanish": "el pollo asado",
+    "persian": "مرغ بریان",
+    "example": "Comemos pollo asado los domingos.",
+    "example_persian": "یکشنبه‌ها مرغ بریان می‌خوریم."
+  },
+  {
+    "spanish": "el flan",
+    "persian": "فلان؛ دسر کاراملی",
+    "example": "El flan es mi postre favorito.",
+    "example_persian": "فلان دسر موردعلاقهٔ من است."
+  },
+  {
+    "spanish": "la crema catalana",
+    "persian": "کرم کاتالان؛ دسر کاتالانی",
+    "example": "La crema catalana es un postre típico.",
+    "example_persian": "کرم کاتالان یک دسر سنتی است."
+  },
+  {
+    "spanish": "la fruta del tiempo",
+    "persian": "میوهٔ فصل",
+    "example": "De postre tomo fruta del tiempo.",
+    "example_persian": "برای دسر میوهٔ فصل می‌خورم."
+  },
+  {
+    "spanish": "el camarero",
+    "persian": "پیشخدمت مرد",
+    "example": "El camarero trae la cuenta.",
+    "example_persian": "پیشخدمت صورت‌حساب را می‌آورد."
+  },
+  {
+    "spanish": "la camarera",
+    "persian": "پیشخدمت زن",
+    "example": "La camarera nos trae el menú.",
+    "example_persian": "پیشخدمت منو را برایمان می‌آورد."
+  },
+  {
+    "spanish": "la propina",
+    "persian": "انعام",
+    "example": "Dejo una propina en el restaurante.",
+    "example_persian": "در رستوران انعام می‌گذارم."
+  },
+  {
+    "spanish": "la botella de agua",
+    "persian": "بطری آب",
+    "example": "Quiero una botella de agua.",
+    "example_persian": "یک بطری آب می‌خواهم."
+  },
+  {
+    "spanish": "otro / otra",
+    "persian": "دیگر؛ یکی دیگر",
+    "example": "Quiero otro café, por favor.",
+    "example_persian": "لطفاً یک قهوهٔ دیگر می‌خواهم."
+  },
+  {
+    "spanish": "el vino blanco",
+    "persian": "شراب سفید",
+    "example": "Mi padre prefiere el vino blanco.",
+    "example_persian": "پدرم شراب سفید را ترجیح می‌دهد."
+  },
+  {
+    "spanish": "la taza",
+    "persian": "فنجان",
+    "example": "Bebo café en una taza pequeña.",
+    "example_persian": "در یک فنجان کوچک قهوه می‌نوشم."
+  },
+  {
+    "spanish": "la nevera",
+    "persian": "یخچال",
+    "example": "La leche está en la nevera.",
+    "example_persian": "شیر در یخچال است."
+  },
+  {
+    "spanish": "el microondas",
+    "persian": "مایکروویو",
+    "example": "Caliento la comida en el microondas.",
+    "example_persian": "غذا را در مایکروویو گرم می‌کنم."
+  },
+  {
+    "spanish": "la cocina",
+    "persian": "آشپزخانه",
+    "example": "La cocina es pequeña pero moderna.",
+    "example_persian": "آشپزخانه کوچک اما مدرن است."
+  },
+  {
+    "spanish": "el lavaplatos",
+    "persian": "ماشین ظرف‌شویی",
+    "example": "El lavaplatos está en la cocina.",
+    "example_persian": "ماشین ظرف‌شویی در آشپزخانه است."
+  },
+  {
+    "spanish": "el lavavajillas",
+    "persian": "ماشین ظرف‌شویی",
+    "example": "Ponemos los platos en el lavavajillas.",
+    "example_persian": "بشقاب‌ها را در ماشین ظرف‌شویی می‌گذاریم."
+  },
+  {
+    "spanish": "la lavadora",
+    "persian": "ماشین لباس‌شویی",
+    "example": "La lavadora está en el baño.",
+    "example_persian": "ماشین لباس‌شویی در حمام است."
+  },
+  {
+    "spanish": "la sala",
+    "persian": "اتاق نشیمن",
+    "example": "Vemos la televisión en la sala.",
+    "example_persian": "در اتاق نشیمن تلویزیون تماشا می‌کنیم."
+  },
+  {
+    "spanish": "el salón",
+    "persian": "هال؛ اتاق نشیمن",
+    "example": "El salón tiene un sofá grande.",
+    "example_persian": "هال یک مبل بزرگ دارد."
+  },
+  {
+    "spanish": "el sofá",
+    "persian": "مبل؛ کاناپه",
+    "example": "El sofá está delante de la televisión.",
+    "example_persian": "مبل جلوی تلویزیون است."
+  },
+  {
+    "spanish": "la estantería",
+    "persian": "قفسه؛ کتابخانه",
+    "example": "Los libros están en la estantería.",
+    "example_persian": "کتاب‌ها در قفسه هستند."
+  },
+  {
+    "spanish": "el televisor",
+    "persian": "تلویزیون؛ دستگاه تلویزیون",
+    "example": "El televisor está en el salón.",
+    "example_persian": "تلویزیون در هال است."
+  },
+  {
+    "spanish": "el lavabo",
+    "persian": "روشویی؛ دستشویی",
+    "example": "El lavabo está al lado de la ducha.",
+    "example_persian": "روشویی کنار دوش است."
+  },
+  {
+    "spanish": "la bañera",
+    "persian": "وان حمام",
+    "example": "El baño tiene una bañera.",
+    "example_persian": "حمام یک وان دارد."
+  },
+  {
+    "spanish": "el espejo",
+    "persian": "آینه",
+    "example": "Hay un espejo en el dormitorio.",
+    "example_persian": "در اتاق خواب یک آینه هست."
+  },
+  {
+    "spanish": "la ducha",
+    "persian": "دوش؛ دوش حمام",
+    "example": "Me ducho por la mañana.",
+    "example_persian": "صبح دوش می‌گیرم."
+  },
+  {
+    "spanish": "la cama",
+    "persian": "تخت",
+    "example": "La cama está junto a la ventana.",
+    "example_persian": "تخت کنار پنجره است."
+  },
+  {
+    "spanish": "el armario",
+    "persian": "کمد",
+    "example": "Guardo la ropa en el armario.",
+    "example_persian": "لباس‌ها را در کمد می‌گذارم."
+  },
+  {
+    "spanish": "la lámpara",
+    "persian": "چراغ؛ آباژور",
+    "example": "La lámpara está encima de la mesa.",
+    "example_persian": "چراغ روی میز است."
+  },
+  {
+    "spanish": "el escritorio",
+    "persian": "میز تحریر",
+    "example": "Estudio en mi escritorio.",
+    "example_persian": "پشت میز تحریرم درس می‌خوانم."
+  },
+  {
+    "spanish": "el balcón",
+    "persian": "بالکن",
+    "example": "El piso tiene un balcón pequeño.",
+    "example_persian": "آپارتمان یک بالکن کوچک دارد."
+  },
+  {
+    "spanish": "el patio",
+    "persian": "حیاط",
+    "example": "Los niños juegan en el patio.",
+    "example_persian": "بچه‌ها در حیاط بازی می‌کنند."
+  },
+  {
+    "spanish": "la puerta",
+    "persian": "در",
+    "example": "La puerta está abierta.",
+    "example_persian": "در باز است."
+  },
+  {
+    "spanish": "la ventana",
+    "persian": "پنجره",
+    "example": "Abro la ventana por la mañana.",
+    "example_persian": "صبح پنجره را باز می‌کنم."
+  },
+  {
+    "spanish": "el piso",
+    "persian": "آپارتمان؛ طبقه",
+    "example": "Vivimos en un piso moderno.",
+    "example_persian": "ما در یک آپارتمان مدرن زندگی می‌کنیم."
+  },
+  {
+    "spanish": "la planta baja",
+    "persian": "طبقهٔ همکف",
+    "example": "Mi piso está en la planta baja.",
+    "example_persian": "آپارتمان من در طبقهٔ همکف است."
+  },
+  {
+    "spanish": "el ascensor",
+    "persian": "آسانسور",
+    "example": "Subo en ascensor.",
+    "example_persian": "با آسانسور بالا می‌روم."
+  },
+  {
+    "spanish": "las afueras",
+    "persian": "حومهٔ شهر",
+    "example": "Viven en las afueras de Madrid.",
+    "example_persian": "آن‌ها در حومهٔ مادرید زندگی می‌کنند."
+  },
+  {
+    "spanish": "el alquiler",
+    "persian": "اجاره؛ اجاره‌بها",
+    "example": "El alquiler es muy caro.",
+    "example_persian": "اجاره‌بها خیلی گران است."
+  },
+  {
+    "spanish": "el intercambio de casas",
+    "persian": "مبادلهٔ خانه‌ها",
+    "example": "Hacemos un intercambio de casas en verano.",
+    "example_persian": "در تابستان خانه‌هایمان را با هم مبادله می‌کنیم."
+  },
+  {
+    "spanish": "la mudanza",
+    "persian": "اسباب‌کشی",
+    "example": "La mudanza es el sábado.",
+    "example_persian": "اسباب‌کشی روز شنبه است."
+  },
+  {
+    "spanish": "la caja",
+    "persian": "جعبه؛ کارتن",
+    "example": "Pongo los libros en una caja.",
+    "example_persian": "کتاب‌ها را در یک کارتن می‌گذارم."
+  },
+  {
+    "spanish": "la maleta",
+    "persian": "چمدان",
+    "example": "Preparo la maleta para el viaje.",
+    "example_persian": "برای سفر چمدانم را آماده می‌کنم."
+  },
+  {
+    "spanish": "encima de",
+    "persian": "روی؛ بالای",
+    "example": "El libro está encima de la mesa.",
+    "example_persian": "کتاب روی میز است."
+  },
+  {
+    "spanish": "debajo de",
+    "persian": "زیر",
+    "example": "El gato está debajo de la cama.",
+    "example_persian": "گربه زیر تخت است."
+  },
+  {
+    "spanish": "entre",
+    "persian": "بین؛ میان",
+    "example": "La mesa está entre el sofá y la puerta.",
+    "example_persian": "میز بین مبل و در است."
+  },
+  {
+    "spanish": "en el centro de",
+    "persian": "در مرکزِ",
+    "example": "El sofá está en el centro del salón.",
+    "example_persian": "مبل در مرکز هال است."
+  },
+  {
+    "spanish": "el colectivo",
+    "persian": "اتوبوس شهری؛ وسیلهٔ حمل‌ونقل عمومی (در آرژانتین)",
+    "example": "En Buenos Aires voy en colectivo.",
+    "example_persian": "در بوئنوس‌آیرس با اتوبوس شهری می‌روم."
+  },
+  {
+    "spanish": "el mate",
+    "persian": "ماته؛ نوشیدنی سنتی آمریکای جنوبی",
+    "example": "En Argentina muchas personas toman mate.",
+    "example_persian": "در آرژانتین افراد زیادی ماته می‌نوشند."
+  },
+  {
+    "spanish": "la Patagonia",
+    "persian": "پاتاگونیا؛ منطقه‌ای در جنوب آمریکای جنوبی",
+    "example": "La Patagonia está en el sur de Argentina y Chile.",
+    "example_persian": "پاتاگونیا در جنوب آرژانتین و شیلی است."
+  },
+  {
+    "spanish": "el puerto",
+    "persian": "بندر",
+    "example": "El puerto está cerca del centro.",
+    "example_persian": "بندر نزدیک مرکز شهر است."
+  },
+  {
+    "spanish": "la librería",
+    "persian": "کتاب‌فروشی",
+    "example": "Compro un libro en la librería.",
+    "example_persian": "از کتاب‌فروشی یک کتاب می‌خرم."
+  },
+  {
+    "spanish": "la galería",
+    "persian": "گالری؛ گذرگاه سرپوشیده",
+    "example": "Visitamos una galería de arte.",
+    "example_persian": "از یک گالری هنری دیدن می‌کنیم."
+  },
+  {
+    "spanish": "el escritor",
+    "persian": "نویسنده",
+    "example": "El escritor vive en Buenos Aires.",
+    "example_persian": "نویسنده در بوئنوس‌آیرس زندگی می‌کند."
+  },
+  {
+    "spanish": "el poeta",
+    "persian": "شاعر",
+    "example": "Pablo Neruda fue un poeta chileno.",
+    "example_persian": "پابلو نرودا شاعر شیلیایی بود."
+  },
+  {
+    "spanish": "el beso",
+    "persian": "بوسه",
+    "example": "En algunos países saludan con un beso.",
+    "example_persian": "در بعضی کشورها با یک بوسه سلام می‌کنند."
+  },
+  {
+    "spanish": "la mano",
+    "persian": "دست",
+    "example": "Le doy la mano a mi amigo.",
+    "example_persian": "با دوستم دست می‌دهم."
+  },
+  {
+    "spanish": "el móvil",
+    "persian": "تلفن همراه",
+    "example": "Te llamo por el móvil.",
+    "example_persian": "با تلفن همراه به تو زنگ می‌زنم."
+  },
+  {
+    "spanish": "el aspecto físico",
+    "persian": "ظاهر؛ ویژگی‌های ظاهری",
+    "example": "Describe el aspecto físico de tu compañero.",
+    "example_persian": "ظاهر هم‌کلاسی‌ات را توصیف کن."
+  },
+  {
+    "spanish": "el sobrino",
+    "persian": "برادرزاده یا خواهرزادهٔ پسر",
+    "example": "Mi sobrino tiene diez años.",
+    "example_persian": "خواهرزاده/برادرزادهٔ من ده سال دارد."
+  },
+  {
+    "spanish": "la sobrina",
+    "persian": "برادرزاده یا خواهرزادهٔ دختر",
+    "example": "Mi sobrina estudia español.",
+    "example_persian": "خواهرزاده/برادرزادهٔ من اسپانیایی می‌خواند."
+  },
+  {
+    "spanish": "el cuñado",
+    "persian": "باجناق؛ شوهر خواهر؛ برادر همسر",
+    "example": "Mi cuñado vive en Valencia.",
+    "example_persian": "برادر همسرم در والنسیا زندگی می‌کند."
+  },
+  {
+    "spanish": "la cuñada",
+    "persian": "خواهر همسر؛ زن برادر",
+    "example": "Mi cuñada trabaja en un banco.",
+    "example_persian": "خواهر همسرم در یک بانک کار می‌کند."
+  },
+  {
+    "spanish": "el primo",
+    "persian": "پسرعمو؛ پسرخاله؛ پسرعمه؛ پسردایی",
+    "example": "Mi primo vive en Chile.",
+    "example_persian": "پسرعمویم در شیلی زندگی می‌کند."
+  },
+  {
+    "spanish": "la prima",
+    "persian": "دخترعمو؛ دخترخاله؛ دخترعمه؛ دختردایی",
+    "example": "Mi prima habla inglés.",
+    "example_persian": "دخترعمویم انگلیسی صحبت می‌کند."
+  },
+  {
+    "spanish": "la habilidad",
+    "persian": "مهارت؛ توانایی",
+    "example": "Tengo habilidad para aprender idiomas.",
+    "example_persian": "در یادگیری زبان‌ها مهارت دارم."
+  },
+  {
+    "spanish": "el conocimiento",
+    "persian": "دانش؛ شناخت",
+    "example": "Es importante tener conocimientos de español.",
+    "example_persian": "داشتن دانش زبان اسپانیایی مهم است."
+  },
+  {
+    "spanish": "la posibilidad",
+    "persian": "امکان؛ احتمال",
+    "example": "Tenemos la posibilidad de viajar.",
+    "example_persian": "ما امکان سفر کردن داریم."
+  },
+  {
+    "spanish": "el permiso",
+    "persian": "اجازه؛ مجوز",
+    "example": "Necesito permiso para entrar.",
+    "example_persian": "برای وارد شدن به اجازه نیاز دارم."
+  },
+  {
+    "spanish": "la ventaja",
+    "persian": "مزیت",
+    "example": "Una ventaja de vivir aquí es la tranquilidad.",
+    "example_persian": "یکی از مزیت‌های زندگی اینجا آرامش است."
+  },
+  {
+    "spanish": "el inconveniente",
+    "persian": "عیب؛ نقطه‌ضعف؛ مشکل",
+    "example": "El principal inconveniente es el precio.",
+    "example_persian": "مشکل اصلی قیمت است."
+  },
+  {
+    "spanish": "la mentira",
+    "persian": "دروغ",
+    "example": "No me gusta decir mentiras.",
+    "example_persian": "دوست ندارم دروغ بگویم."
+  },
+  {
+    "spanish": "la verdad",
+    "persian": "حقیقت",
+    "example": "Siempre digo la verdad.",
+    "example_persian": "همیشه حقیقت را می‌گویم."
+  },
+  {
+    "spanish": "la entrevista",
+    "persian": "مصاحبه",
+    "example": "Mañana tengo una entrevista.",
+    "example_persian": "فردا یک مصاحبه دارم."
+  },
+  {
+    "spanish": "la respuesta",
+    "persian": "پاسخ؛ جواب",
+    "example": "No sé la respuesta.",
+    "example_persian": "جواب را نمی‌دانم."
+  },
+  {
+    "spanish": "el error",
+    "persian": "اشتباه؛ خطا",
+    "example": "He cometido un error.",
+    "example_persian": "من اشتباه کرده‌ام."
+  },
+  {
+    "spanish": "la corrección",
+    "persian": "اصلاح؛ تصحیح",
+    "example": "La corrección está en el libro.",
+    "example_persian": "تصحیح در کتاب است."
+  },
+  {
+    "spanish": "MUDARSE — اسباب‌کشی کردن؛ نقل مکان کردن",
+    "persian": "معنی: اسباب‌کشی کردن؛ نقل مکان کردن\n\nPresente:\nYo: me mudo\nTú: te mudas\nÉl / Ella / Usted: se muda\nNosotros/as: nos mudamos\nVosotros/as: os mudáis\nEllos / Ellas / Ustedes: se mudan\n\nPretérito Perfecto Compuesto:\nYo: me he mudado\nTú: te has mudado\nÉl / Ella / Usted: se ha mudado\nNosotros/as: nos hemos mudado\nVosotros/as: os habéis mudado\nEllos / Ellas / Ustedes: se han mudado\n\nPretérito Indefinido:\nYo: me mudé\nTú: te mudaste\nÉl / Ella / Usted: se mudó\nNosotros/as: nos mudamos\nVosotros/as: os mudasteis\nEllos / Ellas / Ustedes: se mudaron",
+    "example": "مثال‌های Presente:\n1. Yo: me mudo a Madrid.\n2. Tú: te mudas a Madrid.\n3. Él / Ella / Usted: se muda a Madrid.\n4. Nosotros/as: nos mudamos a Madrid.\n5. Vosotros/as: os mudáis a Madrid.\n6. Ellos / Ellas / Ustedes: se mudan a Madrid.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he mudado a Madrid.\n2. Tú: te has mudado a Madrid.\n3. Él / Ella / Usted: se ha mudado a Madrid.\n4. Nosotros/as: nos hemos mudado a Madrid.\n5. Vosotros/as: os habéis mudado a Madrid.\n6. Ellos / Ellas / Ustedes: se han mudado a Madrid.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me mudé a Madrid ayer.\n2. Tú: te mudaste a Madrid ayer.\n3. Él / Ella / Usted: se mudó a Madrid ayer.\n4. Nosotros/as: nos mudamos a Madrid ayer.\n5. Vosotros/as: os mudasteis a Madrid ayer.\n6. Ellos / Ellas / Ustedes: se mudaron a Madrid ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. به مادرید نقل مکان می‌کنم.\n2. به مادرید نقل مکان می‌کنی.\n3. به مادرید نقل مکان می‌کند.\n4. به مادرید نقل مکان می‌کنیم.\n5. به مادرید نقل مکان می‌کنید.\n6. به مادرید نقل مکان می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. به مادرید نقل مکان کردم.\n2. به مادرید نقل مکان کردی.\n3. به مادرید نقل مکان کرد.\n4. به مادرید نقل مکان کردیم.\n5. به مادرید نقل مکان کردید.\n6. به مادرید نقل مکان کردند."
+  },
+  {
+    "spanish": "NACER — متولد شدن؛ به دنیا آمدن",
+    "persian": "معنی: متولد شدن؛ به دنیا آمدن\n\nPresente:\nYo: nazco\nTú: naces\nÉl / Ella / Usted: nace\nNosotros/as: nacemos\nVosotros/as: nacéis\nEllos / Ellas / Ustedes: nacen\n\nPretérito Perfecto Compuesto:\nYo: he nacido\nTú: has nacido\nÉl / Ella / Usted: ha nacido\nNosotros/as: hemos nacido\nVosotros/as: habéis nacido\nEllos / Ellas / Ustedes: han nacido\n\nPretérito Indefinido:\nYo: nací\nTú: naciste\nÉl / Ella / Usted: nació\nNosotros/as: nacimos\nVosotros/as: nacisteis\nEllos / Ellas / Ustedes: nacieron",
+    "example": "مثال‌های Presente:\n1. Yo: nazco en Irán.\n2. Tú: naces en Irán.\n3. Él / Ella / Usted: nace en Irán.\n4. Nosotros/as: nacemos en Irán.\n5. Vosotros/as: nacéis en Irán.\n6. Ellos / Ellas / Ustedes: nacen en Irán.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he nacido en Irán.\n2. Tú: has nacido en Irán.\n3. Él / Ella / Usted: ha nacido en Irán.\n4. Nosotros/as: hemos nacido en Irán.\n5. Vosotros/as: habéis nacido en Irán.\n6. Ellos / Ellas / Ustedes: han nacido en Irán.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: nací en Irán ayer.\n2. Tú: naciste en Irán ayer.\n3. Él / Ella / Usted: nació en Irán ayer.\n4. Nosotros/as: nacimos en Irán ayer.\n5. Vosotros/as: nacisteis en Irán ayer.\n6. Ellos / Ellas / Ustedes: nacieron en Irán ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. در ایران متولد می‌شوم.\n2. در ایران متولد می‌شوی.\n3. در ایران متولد می‌شود.\n4. در ایران متولد می‌شویم.\n5. در ایران متولد می‌شوید.\n6. در ایران متولد می‌شوند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. در ایران متولد می‌شوم.\n2. در ایران متولد می‌شوی.\n3. در ایران متولد می‌شود.\n4. در ایران متولد می‌شویم.\n5. در ایران متولد می‌شوید.\n6. در ایران متولد می‌شوند."
+  },
+  {
+    "spanish": "EMPEZAR — شروع کردن",
+    "persian": "معنی: شروع کردن\n\nPresente:\nYo: empiezo\nTú: empiezas\nÉl / Ella / Usted: empieza\nNosotros/as: empezamos\nVosotros/as: empezáis\nEllos / Ellas / Ustedes: empiezan\n\nPretérito Perfecto Compuesto:\nYo: he empezado\nTú: has empezado\nÉl / Ella / Usted: ha empezado\nNosotros/as: hemos empezado\nVosotros/as: habéis empezado\nEllos / Ellas / Ustedes: han empezado\n\nPretérito Indefinido:\nYo: empecé\nTú: empezaste\nÉl / Ella / Usted: empezó\nNosotros/as: empezamos\nVosotros/as: empezasteis\nEllos / Ellas / Ustedes: empezaron",
+    "example": "مثال‌های Presente:\n1. Yo: empiezo a trabajar.\n2. Tú: empiezas a trabajar.\n3. Él / Ella / Usted: empieza a trabajar.\n4. Nosotros/as: empezamos a trabajar.\n5. Vosotros/as: empezáis a trabajar.\n6. Ellos / Ellas / Ustedes: empiezan a trabajar.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he empezado a trabajar.\n2. Tú: has empezado a trabajar.\n3. Él / Ella / Usted: ha empezado a trabajar.\n4. Nosotros/as: hemos empezado a trabajar.\n5. Vosotros/as: habéis empezado a trabajar.\n6. Ellos / Ellas / Ustedes: han empezado a trabajar.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: empecé a trabajar ayer.\n2. Tú: empezaste a trabajar ayer.\n3. Él / Ella / Usted: empezó a trabajar ayer.\n4. Nosotros/as: empezamos a trabajar ayer.\n5. Vosotros/as: empezasteis a trabajar ayer.\n6. Ellos / Ellas / Ustedes: empezaron a trabajar ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. کار را شروع می‌کنم.\n2. کار را شروع می‌کنی.\n3. کار را شروع می‌کند.\n4. کار را شروع می‌کنیم.\n5. کار را شروع می‌کنید.\n6. کار را شروع می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. کار را شروع کردم.\n2. کار را شروع کردی.\n3. کار را شروع کرد.\n4. کار را شروع کردیم.\n5. کار را شروع کردید.\n6. کار را شروع کردند."
+  },
+  {
+    "spanish": "TERMINAR — تمام کردن؛ به پایان رساندن",
+    "persian": "معنی: تمام کردن؛ به پایان رساندن\n\nPresente:\nYo: termino\nTú: terminas\nÉl / Ella / Usted: termina\nNosotros/as: terminamos\nVosotros/as: termináis\nEllos / Ellas / Ustedes: terminan\n\nPretérito Perfecto Compuesto:\nYo: he terminado\nTú: has terminado\nÉl / Ella / Usted: ha terminado\nNosotros/as: hemos terminado\nVosotros/as: habéis terminado\nEllos / Ellas / Ustedes: han terminado\n\nPretérito Indefinido:\nYo: terminé\nTú: terminaste\nÉl / Ella / Usted: terminó\nNosotros/as: terminamos\nVosotros/as: terminasteis\nEllos / Ellas / Ustedes: terminaron",
+    "example": "مثال‌های Presente:\n1. Yo: termino el trabajo.\n2. Tú: terminas el trabajo.\n3. Él / Ella / Usted: termina el trabajo.\n4. Nosotros/as: terminamos el trabajo.\n5. Vosotros/as: termináis el trabajo.\n6. Ellos / Ellas / Ustedes: terminan el trabajo.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he terminado el trabajo.\n2. Tú: has terminado el trabajo.\n3. Él / Ella / Usted: ha terminado el trabajo.\n4. Nosotros/as: hemos terminado el trabajo.\n5. Vosotros/as: habéis terminado el trabajo.\n6. Ellos / Ellas / Ustedes: han terminado el trabajo.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: terminé el trabajo ayer.\n2. Tú: terminaste el trabajo ayer.\n3. Él / Ella / Usted: terminó el trabajo ayer.\n4. Nosotros/as: terminamos el trabajo ayer.\n5. Vosotros/as: terminasteis el trabajo ayer.\n6. Ellos / Ellas / Ustedes: terminaron el trabajo ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. کار را تمام می‌کنم.\n2. کار را تمام می‌کنی.\n3. کار را تمام می‌کند.\n4. کار را تمام می‌کنیم.\n5. کار را تمام می‌کنید.\n6. کار را تمام می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. کار را تمام کردم.\n2. کار را تمام کردی.\n3. کار را تمام کرد.\n4. کار را تمام کردیم.\n5. کار را تمام کردید.\n6. کار را تمام کردند."
+  },
+  {
+    "spanish": "CASARSE — ازدواج کردن",
+    "persian": "معنی: ازدواج کردن\n\nPresente:\nYo: me caso\nTú: te casas\nÉl / Ella / Usted: se casa\nNosotros/as: nos casamos\nVosotros/as: os casáis\nEllos / Ellas / Ustedes: se casan\n\nPretérito Perfecto Compuesto:\nYo: me he casado\nTú: te has casado\nÉl / Ella / Usted: se ha casado\nNosotros/as: nos hemos casado\nVosotros/as: os habéis casado\nEllos / Ellas / Ustedes: se han casado\n\nPretérito Indefinido:\nYo: me casé\nTú: te casaste\nÉl / Ella / Usted: se casó\nNosotros/as: nos casamos\nVosotros/as: os casasteis\nEllos / Ellas / Ustedes: se casaron",
+    "example": "مثال‌های Presente:\n1. Yo: me caso en 2024.\n2. Tú: te casas en 2024.\n3. Él / Ella / Usted: se casa en 2024.\n4. Nosotros/as: nos casamos en 2024.\n5. Vosotros/as: os casáis en 2024.\n6. Ellos / Ellas / Ustedes: se casan en 2024.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he casado en 2024.\n2. Tú: te has casado en 2024.\n3. Él / Ella / Usted: se ha casado en 2024.\n4. Nosotros/as: nos hemos casado en 2024.\n5. Vosotros/as: os habéis casado en 2024.\n6. Ellos / Ellas / Ustedes: se han casado en 2024.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me casé en 2024.\n2. Tú: te casaste en 2024.\n3. Él / Ella / Usted: se casó en 2024.\n4. Nosotros/as: nos casamos en 2024.\n5. Vosotros/as: os casasteis en 2024.\n6. Ellos / Ellas / Ustedes: se casaron en 2024.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. در سال ۲۰۲۴ ازدواج می‌کنم.\n2. در سال ۲۰۲۴ ازدواج می‌کنی.\n3. در سال ۲۰۲۴ ازدواج می‌کند.\n4. در سال ۲۰۲۴ ازدواج می‌کنیم.\n5. در سال ۲۰۲۴ ازدواج می‌کنید.\n6. در سال ۲۰۲۴ ازدواج می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. در سال ۲۰۲۴ ازدواج کردم.\n2. در سال ۲۰۲۴ ازدواج کردی.\n3. در سال ۲۰۲۴ ازدواج کرد.\n4. در سال ۲۰۲۴ ازدواج کردیم.\n5. در سال ۲۰۲۴ ازدواج کردید.\n6. در سال ۲۰۲۴ ازدواج کردند."
+  },
+  {
+    "spanish": "MORIR — مردن؛ فوت کردن",
+    "persian": "معنی: مردن؛ فوت کردن\n\nPresente:\nYo: muero\nTú: mueres\nÉl / Ella / Usted: muere\nNosotros/as: morimos\nVosotros/as: morís\nEllos / Ellas / Ustedes: mueren\n\nPretérito Perfecto Compuesto:\nYo: he muerto\nTú: has muerto\nÉl / Ella / Usted: ha muerto\nNosotros/as: hemos muerto\nVosotros/as: habéis muerto\nEllos / Ellas / Ustedes: han muerto\n\nPretérito Indefinido:\nYo: morí\nTú: moriste\nÉl / Ella / Usted: murió\nNosotros/as: morimos\nVosotros/as: moristeis\nEllos / Ellas / Ustedes: murieron",
+    "example": "مثال‌های Presente:\n1. Yo: muero en 2010.\n2. Tú: mueres en 2010.\n3. Él / Ella / Usted: muere en 2010.\n4. Nosotros/as: morimos en 2010.\n5. Vosotros/as: morís en 2010.\n6. Ellos / Ellas / Ustedes: mueren en 2010.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he muerto en 2010.\n2. Tú: has muerto en 2010.\n3. Él / Ella / Usted: ha muerto en 2010.\n4. Nosotros/as: hemos muerto en 2010.\n5. Vosotros/as: habéis muerto en 2010.\n6. Ellos / Ellas / Ustedes: han muerto en 2010.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: morí en 2010.\n2. Tú: moriste en 2010.\n3. Él / Ella / Usted: murió en 2010.\n4. Nosotros/as: morimos en 2010.\n5. Vosotros/as: moristeis en 2010.\n6. Ellos / Ellas / Ustedes: murieron en 2010.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. در سال ۲۰۱۰ فوت می‌کنم.\n2. در سال ۲۰۱۰ فوت می‌کنی.\n3. در سال ۲۰۱۰ فوت می‌کند.\n4. در سال ۲۰۱۰ فوت می‌کنیم.\n5. در سال ۲۰۱۰ فوت می‌کنید.\n6. در سال ۲۰۱۰ فوت می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. در سال ۲۰۱۰ فوت کردم.\n2. در سال ۲۰۱۰ فوت کردی.\n3. در سال ۲۰۱۰ فوت کرد.\n4. در سال ۲۰۱۰ فوت کردیم.\n5. در سال ۲۰۱۰ فوت کردید.\n6. در سال ۲۰۱۰ فوت کردند."
+  },
+  {
+    "spanish": "DAR — دادن",
+    "persian": "معنی: دادن\n\nPresente:\nYo: doy\nTú: das\nÉl / Ella / Usted: da\nNosotros/as: damos\nVosotros/as: dais\nEllos / Ellas / Ustedes: dan\n\nPretérito Perfecto Compuesto:\nYo: he dado\nTú: has dado\nÉl / Ella / Usted: ha dado\nNosotros/as: hemos dado\nVosotros/as: habéis dado\nEllos / Ellas / Ustedes: han dado\n\nPretérito Indefinido:\nYo: di\nTú: diste\nÉl / Ella / Usted: dio\nNosotros/as: dimos\nVosotros/as: disteis\nEllos / Ellas / Ustedes: dieron",
+    "example": "مثال‌های Presente:\n1. Yo: doy un regalo.\n2. Tú: das un regalo.\n3. Él / Ella / Usted: da un regalo.\n4. Nosotros/as: damos un regalo.\n5. Vosotros/as: dais un regalo.\n6. Ellos / Ellas / Ustedes: dan un regalo.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he dado un regalo.\n2. Tú: has dado un regalo.\n3. Él / Ella / Usted: ha dado un regalo.\n4. Nosotros/as: hemos dado un regalo.\n5. Vosotros/as: habéis dado un regalo.\n6. Ellos / Ellas / Ustedes: han dado un regalo.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: di un regalo ayer.\n2. Tú: diste un regalo ayer.\n3. Él / Ella / Usted: dio un regalo ayer.\n4. Nosotros/as: dimos un regalo ayer.\n5. Vosotros/as: disteis un regalo ayer.\n6. Ellos / Ellas / Ustedes: dieron un regalo ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. یک هدیه می‌دهم.\n2. یک هدیه می‌دهی.\n3. یک هدیه می‌دهد.\n4. یک هدیه می‌دهیم.\n5. یک هدیه می‌دهید.\n6. یک هدیه می‌دهند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. یک هدیه می‌دهم.\n2. یک هدیه می‌دهی.\n3. یک هدیه می‌دهد.\n4. یک هدیه می‌دهیم.\n5. یک هدیه می‌دهید.\n6. یک هدیه می‌دهند."
+  },
+  {
+    "spanish": "VOLVER — برگشتن؛ بازگشتن",
+    "persian": "معنی: برگشتن؛ بازگشتن\n\nPresente:\nYo: vuelvo\nTú: vuelves\nÉl / Ella / Usted: vuelve\nNosotros/as: volvemos\nVosotros/as: volvéis\nEllos / Ellas / Ustedes: vuelven\n\nPretérito Perfecto Compuesto:\nYo: he vuelto\nTú: has vuelto\nÉl / Ella / Usted: ha vuelto\nNosotros/as: hemos vuelto\nVosotros/as: habéis vuelto\nEllos / Ellas / Ustedes: han vuelto\n\nPretérito Indefinido:\nYo: volví\nTú: volviste\nÉl / Ella / Usted: volvió\nNosotros/as: volvimos\nVosotros/as: volvisteis\nEllos / Ellas / Ustedes: volvieron",
+    "example": "مثال‌های Presente:\n1. Yo: vuelvo a casa.\n2. Tú: vuelves a casa.\n3. Él / Ella / Usted: vuelve a casa.\n4. Nosotros/as: volvemos a casa.\n5. Vosotros/as: volvéis a casa.\n6. Ellos / Ellas / Ustedes: vuelven a casa.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he vuelto a casa.\n2. Tú: has vuelto a casa.\n3. Él / Ella / Usted: ha vuelto a casa.\n4. Nosotros/as: hemos vuelto a casa.\n5. Vosotros/as: habéis vuelto a casa.\n6. Ellos / Ellas / Ustedes: han vuelto a casa.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: volví a casa ayer.\n2. Tú: volviste a casa ayer.\n3. Él / Ella / Usted: volvió a casa ayer.\n4. Nosotros/as: volvimos a casa ayer.\n5. Vosotros/as: volvisteis a casa ayer.\n6. Ellos / Ellas / Ustedes: volvieron a casa ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. به خانه برمی‌گردم.\n2. به خانه برمی‌گردی.\n3. به خانه برمی‌گردد.\n4. به خانه برمی‌گردیم.\n5. به خانه برمی‌گردید.\n6. به خانه برمی‌گردند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. به خانه برمی‌گردم.\n2. به خانه برمی‌گردی.\n3. به خانه برمی‌گردد.\n4. به خانه برمی‌گردیم.\n5. به خانه برمی‌گردید.\n6. به خانه برمی‌گردند."
+  },
+  {
+    "spanish": "OLVIDAR — فراموش کردن",
+    "persian": "معنی: فراموش کردن\n\nPresente:\nYo: olvido\nTú: olvidas\nÉl / Ella / Usted: olvida\nNosotros/as: olvidamos\nVosotros/as: olvidáis\nEllos / Ellas / Ustedes: olvidan\n\nPretérito Perfecto Compuesto:\nYo: he olvidado\nTú: has olvidado\nÉl / Ella / Usted: ha olvidado\nNosotros/as: hemos olvidado\nVosotros/as: habéis olvidado\nEllos / Ellas / Ustedes: han olvidado\n\nPretérito Indefinido:\nYo: olvidé\nTú: olvidaste\nÉl / Ella / Usted: olvidó\nNosotros/as: olvidamos\nVosotros/as: olvidasteis\nEllos / Ellas / Ustedes: olvidaron",
+    "example": "مثال‌های Presente:\n1. Yo: olvido las llaves.\n2. Tú: olvidas las llaves.\n3. Él / Ella / Usted: olvida las llaves.\n4. Nosotros/as: olvidamos las llaves.\n5. Vosotros/as: olvidáis las llaves.\n6. Ellos / Ellas / Ustedes: olvidan las llaves.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he olvidado las llaves.\n2. Tú: has olvidado las llaves.\n3. Él / Ella / Usted: ha olvidado las llaves.\n4. Nosotros/as: hemos olvidado las llaves.\n5. Vosotros/as: habéis olvidado las llaves.\n6. Ellos / Ellas / Ustedes: han olvidado las llaves.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: olvidé las llaves ayer.\n2. Tú: olvidaste las llaves ayer.\n3. Él / Ella / Usted: olvidó las llaves ayer.\n4. Nosotros/as: olvidamos las llaves ayer.\n5. Vosotros/as: olvidasteis las llaves ayer.\n6. Ellos / Ellas / Ustedes: olvidaron las llaves ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. کلیدها را فراموش می‌کنم.\n2. کلیدها را فراموش می‌کنی.\n3. کلیدها را فراموش می‌کند.\n4. کلیدها را فراموش می‌کنیم.\n5. کلیدها را فراموش می‌کنید.\n6. کلیدها را فراموش می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. کلیدها را فراموش کردم.\n2. کلیدها را فراموش کردی.\n3. کلیدها را فراموش کرد.\n4. کلیدها را فراموش کردیم.\n5. کلیدها را فراموش کردید.\n6. کلیدها را فراموش کردند."
+  },
+  {
+    "spanish": "ENSEÑAR — آموزش دادن؛ نشان دادن",
+    "persian": "معنی: آموزش دادن؛ نشان دادن\n\nPresente:\nYo: enseño\nTú: enseñas\nÉl / Ella / Usted: enseña\nNosotros/as: enseñamos\nVosotros/as: enseñáis\nEllos / Ellas / Ustedes: enseñan\n\nPretérito Perfecto Compuesto:\nYo: he enseñado\nTú: has enseñado\nÉl / Ella / Usted: ha enseñado\nNosotros/as: hemos enseñado\nVosotros/as: habéis enseñado\nEllos / Ellas / Ustedes: han enseñado\n\nPretérito Indefinido:\nYo: enseñé\nTú: enseñaste\nÉl / Ella / Usted: enseñó\nNosotros/as: enseñamos\nVosotros/as: enseñasteis\nEllos / Ellas / Ustedes: enseñaron",
+    "example": "مثال‌های Presente:\n1. Yo: enseño español.\n2. Tú: enseñas español.\n3. Él / Ella / Usted: enseña español.\n4. Nosotros/as: enseñamos español.\n5. Vosotros/as: enseñáis español.\n6. Ellos / Ellas / Ustedes: enseñan español.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he enseñado español.\n2. Tú: has enseñado español.\n3. Él / Ella / Usted: ha enseñado español.\n4. Nosotros/as: hemos enseñado español.\n5. Vosotros/as: habéis enseñado español.\n6. Ellos / Ellas / Ustedes: han enseñado español.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: enseñé español ayer.\n2. Tú: enseñaste español ayer.\n3. Él / Ella / Usted: enseñó español ayer.\n4. Nosotros/as: enseñamos español ayer.\n5. Vosotros/as: enseñasteis español ayer.\n6. Ellos / Ellas / Ustedes: enseñaron español ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. اسپانیایی آموزش می‌دهم.\n2. اسپانیایی آموزش می‌دهی.\n3. اسپانیایی آموزش می‌دهد.\n4. اسپانیایی آموزش می‌دهیم.\n5. اسپانیایی آموزش می‌دهید.\n6. اسپانیایی آموزش می‌دهند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. اسپانیایی آموزش می‌دهم.\n2. اسپانیایی آموزش می‌دهی.\n3. اسپانیایی آموزش می‌دهد.\n4. اسپانیایی آموزش می‌دهیم.\n5. اسپانیایی آموزش می‌دهید.\n6. اسپانیایی آموزش می‌دهند."
+  },
+  {
+    "spanish": "DESPEDIRSE — خداحافظی کردن",
+    "persian": "معنی: خداحافظی کردن\n\nPresente:\nYo: me despido\nTú: te despides\nÉl / Ella / Usted: se despide\nNosotros/as: nos despedimos\nVosotros/as: os despedís\nEllos / Ellas / Ustedes: se despiden\n\nPretérito Perfecto Compuesto:\nYo: me he despedido\nTú: te has despedido\nÉl / Ella / Usted: se ha despedido\nNosotros/as: nos hemos despedido\nVosotros/as: os habéis despedido\nEllos / Ellas / Ustedes: se han despedido\n\nPretérito Indefinido:\nYo: me despedí\nTú: te despediste\nÉl / Ella / Usted: se despidió\nNosotros/as: nos despedimos\nVosotros/as: os despedisteis\nEllos / Ellas / Ustedes: se despidieron",
+    "example": "مثال‌های Presente:\n1. Yo: me despido de mis amigos.\n2. Tú: te despides de tus amigos.\n3. Él / Ella / Usted: se despide de sus amigos.\n4. Nosotros/as: nos despedimos de nuestros amigos.\n5. Vosotros/as: os despedís de vuestros amigos.\n6. Ellos / Ellas / Ustedes: se despiden de sus amigos.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he despedido de mis amigos.\n2. Tú: te has despedido de tus amigos.\n3. Él / Ella / Usted: se ha despedido de sus amigos.\n4. Nosotros/as: nos hemos despedido de nuestros amigos.\n5. Vosotros/as: os habéis despedido de vuestros amigos.\n6. Ellos / Ellas / Ustedes: se han despedido de sus amigos.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me despedí de mis amigos ayer.\n2. Tú: te despediste de tus amigos ayer.\n3. Él / Ella / Usted: se despidió de sus amigos ayer.\n4. Nosotros/as: nos despedimos de nuestros amigos ayer.\n5. Vosotros/as: os despedisteis de vuestros amigos ayer.\n6. Ellos / Ellas / Ustedes: se despidieron de sus amigos ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. با دوستانم خداحافظی می‌کنم.\n2. با دوستانت خداحافظی می‌کنی.\n3. با دوستانش خداحافظی می‌کند.\n4. با دوستانمان خداحافظی می‌کنیم.\n5. با دوستانتان خداحافظی می‌کنید.\n6. با دوستانشان خداحافظی می‌کنند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. با دوستانم خداحافظی کردم.\n2. با دوستانت خداحافظی کردی.\n3. با دوستانش خداحافظی کرد.\n4. با دوستانمان خداحافظی کردیم.\n5. با دوستانتان خداحافظی کردید.\n6. با دوستانشان خداحافظی کردند."
+  },
+  {
+    "spanish": "ABRAZARSE — همدیگر را در آغوش گرفتن؛ همدیگر را بغل کردن",
+    "persian": "معنی: همدیگر را در آغوش گرفتن؛ همدیگر را بغل کردن\n\nPresente:\nYo: me abrazo\nTú: te abrazas\nÉl / Ella / Usted: se abraza\nNosotros/as: nos abrazamos\nVosotros/as: os abrazáis\nEllos / Ellas / Ustedes: se abrazan\n\nPretérito Perfecto Compuesto:\nYo: me he abrazado\nTú: te has abrazado\nÉl / Ella / Usted: se ha abrazado\nNosotros/as: nos hemos abrazado\nVosotros/as: os habéis abrazado\nEllos / Ellas / Ustedes: se han abrazado\n\nPretérito Indefinido:\nYo: me abracé\nTú: te abrazaste\nÉl / Ella / Usted: se abrazó\nNosotros/as: nos abrazamos\nVosotros/as: os abrazasteis\nEllos / Ellas / Ustedes: se abrazaron",
+    "example": "مثال‌های Presente:\n1. Yo: me abrazo al saludarnos.\n2. Tú: te abrazas al saludaros.\n3. Él / Ella / Usted: se abraza al saludarse.\n4. Nosotros/as: nos abrazamos al saludarnos.\n5. Vosotros/as: os abrazáis al saludaros.\n6. Ellos / Ellas / Ustedes: se abrazan al saludarse.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he abrazado al saludarnos.\n2. Tú: te has abrazado al saludaros.\n3. Él / Ella / Usted: se ha abrazado al saludarse.\n4. Nosotros/as: nos hemos abrazado al saludarnos.\n5. Vosotros/as: os habéis abrazado al saludaros.\n6. Ellos / Ellas / Ustedes: se han abrazado al saludarse.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me abracé al saludarnos ayer.\n2. Tú: te abrazaste al saludaros ayer.\n3. Él / Ella / Usted: se abrazó al saludarse ayer.\n4. Nosotros/as: nos abrazamos al saludarnos ayer.\n5. Vosotros/as: os abrazasteis al saludaros ayer.\n6. Ellos / Ellas / Ustedes: se abrazaron al saludarse ayer.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. هنگام سلام کردن همدیگر را در آغوش می‌گیرم.\n2. هنگام سلام کردن همدیگر را در آغوش می‌گیری.\n3. هنگام سلام کردن همدیگر را در آغوش می‌گیرد.\n4. هنگام سلام کردن همدیگر را در آغوش می‌گیریم.\n5. هنگام سلام کردن همدیگر را در آغوش می‌گیرید.\n6. هنگام سلام کردن همدیگر را در آغوش می‌گیرند.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. این کار را انجام داده‌ام.\n2. این کار را انجام داده‌ای.\n3. این کار را انجام داده است.\n4. این کار را انجام داده‌ایم.\n5. این کار را انجام داده‌اید.\n6. این کار را انجام داده‌اند.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. هنگام سلام کردن همدیگر را در آغوش می‌گیرم.\n2. هنگام سلام کردن همدیگر را در آغوش می‌گیری.\n3. هنگام سلام کردن همدیگر را در آغوش می‌گیرد.\n4. هنگام سلام کردن همدیگر را در آغوش می‌گیریم.\n5. هنگام سلام کردن همدیگر را در آغوش می‌گیرید.\n6. هنگام سلام کردن همدیگر را در آغوش می‌گیرند."
   }
 ]
