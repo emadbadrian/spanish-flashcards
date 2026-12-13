@@ -7540,5 +7540,317 @@
     "persian": "معنی: رسیدن؛ وارد شدن\n\nصرف در زمان حال (Presente):\nYo: llego\nTú: llegas\nÉl / Ella / Usted: llega\nNosotros/as: llegamos\nVosotros/as: llegáis\nEllos / Ellas / Ustedes: llegan\n\nصرف در گذشتهٔ کامل (Pretérito Perfecto Compuesto):\nYo: he llegado\nTú: has llegado\nÉl / Ella / Usted: ha llegado\nNosotros/as: hemos llegado\nVosotros/as: habéis llegado\nEllos / Ellas / Ustedes: han llegado\n\nصرف در گذشتهٔ ساده (Pretérito Indefinido):\nYo: llegué\nTú: llegaste\nÉl / Ella / Usted: llegó\nNosotros/as: llegamos\nVosotros/as: llegasteis\nEllos / Ellas / Ustedes: llegaron",
     "example": "نمونه‌های زمان حال (Presente):\n1. Yo llego a casa temprano.\n2. Tú llegas a casa temprano.\n3. Él llega a casa temprano.\n4. Nosotros llegamos a casa temprano.\n5. Vosotros llegáis a casa temprano.\n6. Ellos llegan a casa temprano.\n\nنمونه‌های گذشتهٔ کامل (Pretérito Perfecto Compuesto):\n1. Yo he llegado a casa temprano.\n2. Tú has llegado a casa temprano.\n3. Él ha llegado a casa temprano.\n4. Nosotros hemos llegado a casa temprano.\n5. Vosotros habéis llegado a casa temprano.\n6. Ellos han llegado a casa temprano.\n\nنمونه‌های گذشتهٔ ساده (Pretérito Indefinido):\n1. Yo llegué a casa temprano ayer.\n2. Tú llegaste a casa temprano ayer.\n3. Él llegó a casa temprano ayer.\n4. Nosotros llegamos a casa temprano ayer.\n5. Vosotros llegasteis a casa temprano ayer.\n6. Ellos llegaron a casa temprano ayer.",
     "example_persian": "ترجمهٔ مثال‌های زمان حال:\n1. من زود به خانه می‌رسم.\n2. تو زود به خانه می‌رسی.\n3. او زود به خانه می‌رسد.\n4. ما زود به خانه می‌رسیم.\n5. شما زود به خانه می‌رسید.\n6. آن‌ها زود به خانه می‌رسند.\n\nترجمهٔ مثال‌های گذشتهٔ کامل:\n1. من زود به خانه رسیده‌ام.\n2. تو زود به خانه رسیده‌ای.\n3. او زود به خانه رسیده است.\n4. ما زود به خانه رسیده‌ایم.\n5. شما زود به خانه رسیده‌اید.\n6. آن‌ها زود به خانه رسیده‌اند.\n\nترجمهٔ مثال‌های گذشتهٔ ساده:\n1. من دیروز زود به خانه رسیدم.\n2. تو دیروز زود به خانه رسیدی.\n3. او دیروز زود به خانه رسید.\n4. ما دیروز زود به خانه رسیدیم.\n5. شما دیروز زود به خانه رسیدید.\n6. آن‌ها دیروز زود به خانه رسیدند."
+  },
+  {
+    "spanish": "el alojamiento",
+    "persian": "محل اقامت؛ اقامتگاه",
+    "example": "Busco un alojamiento cerca del centro.",
+    "example_persian": "دنبال یک اقامتگاه نزدیک مرکز شهر می‌گردم."
+  },
+  {
+    "spanish": "la habitación individual",
+    "persian": "اتاق یک‌نفره",
+    "example": "Quiero reservar una habitación individual.",
+    "example_persian": "می‌خواهم یک اتاق یک‌نفره رزرو کنم."
+  },
+  {
+    "spanish": "la habitación doble",
+    "persian": "اتاق دونفره",
+    "example": "Necesitamos una habitación doble.",
+    "example_persian": "ما به یک اتاق دونفره نیاز داریم."
+  },
+  {
+    "spanish": "con baño completo",
+    "persian": "با حمام و سرویس کامل",
+    "example": "La habitación tiene baño completo.",
+    "example_persian": "اتاق حمام و سرویس کامل دارد."
+  },
+  {
+    "spanish": "con vistas al mar",
+    "persian": "با منظرهٔ دریا",
+    "example": "El hotel tiene habitaciones con vistas al mar.",
+    "example_persian": "هتل اتاق‌هایی با منظرهٔ دریا دارد."
+  },
+  {
+    "spanish": "la pensión completa",
+    "persian": "اقامت همراه با هر سه وعدهٔ غذایی",
+    "example": "La pensión completa incluye todas las comidas.",
+    "example_persian": "اقامت با وعدهٔ کامل شامل همهٔ وعده‌های غذایی است."
+  },
+  {
+    "spanish": "la media pensión",
+    "persian": "اقامت همراه با دو وعدهٔ غذایی",
+    "example": "La media pensión incluye el desayuno y la cena.",
+    "example_persian": "اقامت نیم‌پانسیون شامل صبحانه و شام است."
+  },
+  {
+    "spanish": "el albergue",
+    "persian": "مسافرخانه؛ خوابگاه ارزان",
+    "example": "Dormimos en un albergue.",
+    "example_persian": "در یک مسافرخانهٔ ارزان خوابیدیم."
+  },
+  {
+    "spanish": "el peregrino / la peregrina",
+    "persian": "زائر؛ زائر پیاده",
+    "example": "Muchos peregrinos hacen el Camino de Santiago.",
+    "example_persian": "زائران زیادی مسیر سانتیاگو را طی می‌کنند."
+  },
+  {
+    "spanish": "la mochila",
+    "persian": "کوله‌پشتی",
+    "example": "Llevo la mochila en la espalda.",
+    "example_persian": "کوله‌پشتی را روی پشتم حمل می‌کنم."
+  },
+  {
+    "spanish": "los calcetines",
+    "persian": "جوراب‌ها",
+    "example": "Necesito unos calcetines limpios.",
+    "example_persian": "به چند جوراب تمیز نیاز دارم."
+  },
+  {
+    "spanish": "las botas de montaña",
+    "persian": "کفش‌های کوهنوردی",
+    "example": "Llevo botas de montaña cómodas.",
+    "example_persian": "کفش‌های کوهنوردی راحتی می‌پوشم."
+  },
+  {
+    "spanish": "la chaqueta",
+    "persian": "کاپشن؛ ژاکت",
+    "example": "Me pongo la chaqueta porque hace frío.",
+    "example_persian": "چون هوا سرد است کاپشن می‌پوشم."
+  },
+  {
+    "spanish": "la falda",
+    "persian": "دامن",
+    "example": "La falda es de color gris.",
+    "example_persian": "دامن خاکستری است."
+  },
+  {
+    "spanish": "el jersey",
+    "persian": "پلیور؛ ژاکت بافتنی",
+    "example": "Llevo un jersey de lana.",
+    "example_persian": "یک پلیور پشمی پوشیده‌ام."
+  },
+  {
+    "spanish": "la camiseta",
+    "persian": "تی‌شرت",
+    "example": "La camiseta es de algodón.",
+    "example_persian": "تی‌شرت نخی است."
+  },
+  {
+    "spanish": "el gorro",
+    "persian": "کلاه",
+    "example": "En invierno llevo un gorro.",
+    "example_persian": "در زمستان کلاه می‌پوشم."
+  },
+  {
+    "spanish": "el algodón",
+    "persian": "پنبه؛ نخ پنبه‌ای",
+    "example": "Esta camiseta es de algodón.",
+    "example_persian": "این تی‌شرت نخی است."
+  },
+  {
+    "spanish": "la lana",
+    "persian": "پشم",
+    "example": "El jersey es de lana.",
+    "example_persian": "پلیور از پشم است."
+  },
+  {
+    "spanish": "el clima",
+    "persian": "آب‌وهوا؛ اقلیم",
+    "example": "El clima de esta región es agradable.",
+    "example_persian": "آب‌وهوای این منطقه مطبوع است."
+  },
+  {
+    "spanish": "la niebla",
+    "persian": "مه",
+    "example": "Hay mucha niebla esta mañana.",
+    "example_persian": "امروز صبح مه زیادی وجود دارد."
+  },
+  {
+    "spanish": "la nieve",
+    "persian": "برف",
+    "example": "En invierno hay nieve en la montaña.",
+    "example_persian": "در زمستان در کوهستان برف هست."
+  },
+  {
+    "spanish": "el viento",
+    "persian": "باد",
+    "example": "Hoy hace mucho viento.",
+    "example_persian": "امروز باد زیادی می‌وزد."
+  },
+  {
+    "spanish": "la temperatura",
+    "persian": "دما؛ درجهٔ حرارت",
+    "example": "La temperatura es de veinte grados.",
+    "example_persian": "دما بیست درجه است."
+  },
+  {
+    "spanish": "la primavera",
+    "persian": "بهار",
+    "example": "En primavera hace buen tiempo.",
+    "example_persian": "در بهار هوا خوب است."
+  },
+  {
+    "spanish": "el verano",
+    "persian": "تابستان",
+    "example": "En verano hace mucho calor.",
+    "example_persian": "در تابستان هوا خیلی گرم است."
+  },
+  {
+    "spanish": "el otoño",
+    "persian": "پاییز",
+    "example": "En otoño llueve mucho.",
+    "example_persian": "در پاییز زیاد باران می‌بارد."
+  },
+  {
+    "spanish": "el invierno",
+    "persian": "زمستان",
+    "example": "En invierno hace frío.",
+    "example_persian": "در زمستان هوا سرد است."
+  },
+  {
+    "spanish": "la excursión",
+    "persian": "گردش؛ سفر کوتاه",
+    "example": "Preparamos una excursión por la montaña.",
+    "example_persian": "برای گردش در کوهستان آماده می‌شویم."
+  },
+  {
+    "spanish": "la cascada",
+    "persian": "آبشار",
+    "example": "Visitamos una cascada.",
+    "example_persian": "از یک آبشار دیدن می‌کنیم."
+  },
+  {
+    "spanish": "la isla",
+    "persian": "جزیره",
+    "example": "Mallorca es una isla.",
+    "example_persian": "مایورکا یک جزیره است."
+  },
+  {
+    "spanish": "el material",
+    "persian": "جنس؛ ماده",
+    "example": "¿De qué material es el jersey?",
+    "example_persian": "جنس پلیور چیست؟"
+  },
+  {
+    "spanish": "el color",
+    "persian": "رنگ",
+    "example": "¿Qué color prefieres?",
+    "example_persian": "چه رنگی را ترجیح می‌دهی؟"
+  },
+  {
+    "spanish": "el pronóstico del tiempo",
+    "persian": "پیش‌بینی آب‌وهوا",
+    "example": "Miro el pronóstico del tiempo.",
+    "example_persian": "پیش‌بینی آب‌وهوا را نگاه می‌کنم."
+  },
+  {
+    "spanish": "CAMINAR — پیاده‌روی کردن؛ راه رفتن",
+    "persian": "معنی: پیاده‌روی کردن؛ راه رفتن\n\nPresente:\nYo: camino\nTú: caminas\nÉl / Ella / Usted: camina\nNosotros/as: caminamos\nVosotros/as: camináis\nEllos / Ellas / Ustedes: caminan\n\nPretérito Perfecto Compuesto:\nYo: he caminado\nTú: has caminado\nÉl / Ella / Usted: ha caminado\nNosotros/as: hemos caminado\nVosotros/as: habéis caminado\nEllos / Ellas / Ustedes: han caminado\n\nPretérito Indefinido:\nYo: caminé\nTú: caminaste\nÉl / Ella / Usted: caminó\nNosotros/as: caminamos\nVosotros/as: caminasteis\nEllos / Ellas / Ustedes: caminaron",
+    "example": "مثال‌های Presente:\n1. Yo: camino por el parque.\n2. Tú: caminas por el parque.\n3. Él / Ella / Usted: camina por el parque.\n4. Nosotros/as: caminamos por el parque.\n5. Vosotros/as: camináis por el parque.\n6. Ellos / Ellas / Ustedes: caminan por el parque.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he caminado por el parque.\n2. Tú: has caminado por el parque.\n3. Él / Ella / Usted: ha caminado por el parque.\n4. Nosotros/as: hemos caminado por el parque.\n5. Vosotros/as: habéis caminado por el parque.\n6. Ellos / Ellas / Ustedes: han caminado por el parque.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: caminé por el parque.\n2. Tú: caminaste por el parque.\n3. Él / Ella / Usted: caminó por el parque.\n4. Nosotros/as: caminamos por el parque.\n5. Vosotros/as: caminasteis por el parque.\n6. Ellos / Ellas / Ustedes: caminaron por el parque.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: camino por el parque.\n2. Tú: Tú: caminas por el parque.\n3. Él / Ella / Usted: Él / Ella / Usted: camina por el parque.\n4. Nosotros/as: Nosotros/as: caminamos por el parque.\n5. Vosotros/as: Vosotros/as: camináis por el parque.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: caminan por el parque.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: he caminado por el parque.\n2. Tú: Tú: has caminado por el parque.\n3. Él / Ella / Usted: Él / Ella / Usted: ha caminado por el parque.\n4. Nosotros/as: Nosotros/as: hemos caminado por el parque.\n5. Vosotros/as: Vosotros/as: habéis caminado por el parque.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: han caminado por el parque.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: caminé por el parque.\n2.  Tú: Tú: caminaste por el parque.\n3.  Él / Ella / Usted: Él / Ella / Usted: caminó por el parque.\n4.  Nosotros/as: Nosotros/as: caminamos por el parque.\n5.  Vosotros/as: Vosotros/as: caminasteis por el parque.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: caminaron por el parque."
+  },
+  {
+    "spanish": "LAVARSE — خود را شستن",
+    "persian": "معنی: خود را شستن\n\nPresente:\nYo: me lavo\nTú: te lavas\nÉl / Ella / Usted: se lava\nNosotros/as: nos lavamos\nVosotros/as: os laváis\nEllos / Ellas / Ustedes: se lavan\n\nPretérito Perfecto Compuesto:\nYo: me he lavado\nTú: te has lavado\nÉl / Ella / Usted: se ha lavado\nNosotros/as: nos hemos lavado\nVosotros/as: os habéis lavado\nEllos / Ellas / Ustedes: se han lavado\n\nPretérito Indefinido:\nYo: me lavé\nTú: te lavaste\nÉl / Ella / Usted: se lavó\nNosotros/as: nos lavamos\nVosotros/as: os lavasteis\nEllos / Ellas / Ustedes: se lavaron",
+    "example": "مثال‌های Presente:\n1. Yo: me lavo las manos.\n2. Tú: te lavas las manos.\n3. Él / Ella / Usted: se lava las manos.\n4. Nosotros/as: nos lavamos las manos.\n5. Vosotros/as: os laváis las manos.\n6. Ellos / Ellas / Ustedes: se lavan las manos.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he lavado las manos.\n2. Tú: te has lavado las manos.\n3. Él / Ella / Usted: se ha lavado las manos.\n4. Nosotros/as: nos hemos lavado las manos.\n5. Vosotros/as: os habéis lavado las manos.\n6. Ellos / Ellas / Ustedes: se han lavado las manos.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me lavé las manos.\n2. Tú: te lavaste las manos.\n3. Él / Ella / Usted: se lavó las manos.\n4. Nosotros/as: nos lavamos las manos.\n5. Vosotros/as: os lavasteis las manos.\n6. Ellos / Ellas / Ustedes: se lavaron las manos.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: me lavo las manos.\n2. Tú: Tú: te lavas las manos.\n3. Él / Ella / Usted: Él / Ella / Usted: se lava las manos.\n4. Nosotros/as: Nosotros/as: nos lavamos las manos.\n5. Vosotros/as: Vosotros/as: os laváis las manos.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se lavan las manos.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: me he lavado las manos.\n2. Tú: Tú: te has lavado las manos.\n3. Él / Ella / Usted: Él / Ella / Usted: se ha lavado las manos.\n4. Nosotros/as: Nosotros/as: nos hemos lavado las manos.\n5. Vosotros/as: Vosotros/as: os habéis lavado las manos.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se han lavado las manos.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: me lavé las manos.\n2.  Tú: Tú: te lavaste las manos.\n3.  Él / Ella / Usted: Él / Ella / Usted: se lavó las manos.\n4.  Nosotros/as: Nosotros/as: nos lavamos las manos.\n5.  Vosotros/as: Vosotros/as: os lavasteis las manos.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se lavaron las manos."
+  },
+  {
+    "spanish": "SENTARSE — نشستن",
+    "persian": "معنی: نشستن\n\nPresente:\nYo: me siento\nTú: te sientas\nÉl / Ella / Usted: se sienta\nNosotros/as: nos sentamos\nVosotros/as: os sentáis\nEllos / Ellas / Ustedes: se sientan\n\nPretérito Perfecto Compuesto:\nYo: me he sentado\nTú: te has sentado\nÉl / Ella / Usted: se ha sentado\nNosotros/as: nos hemos sentado\nVosotros/as: os habéis sentado\nEllos / Ellas / Ustedes: se han sentado\n\nPretérito Indefinido:\nYo: me senté\nTú: te sentaste\nÉl / Ella / Usted: se sentó\nNosotros/as: nos sentamos\nVosotros/as: os sentasteis\nEllos / Ellas / Ustedes: se sentaron",
+    "example": "مثال‌های Presente:\n1. Yo: me siento cerca de la ventana.\n2. Tú: te sientas cerca de la ventana.\n3. Él / Ella / Usted: se sienta cerca de la ventana.\n4. Nosotros/as: nos sentamos cerca de la ventana.\n5. Vosotros/as: os sentáis cerca de la ventana.\n6. Ellos / Ellas / Ustedes: se sientan cerca de la ventana.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he sentado cerca de la ventana.\n2. Tú: te has sentado cerca de la ventana.\n3. Él / Ella / Usted: se ha sentado cerca de la ventana.\n4. Nosotros/as: nos hemos sentado cerca de la ventana.\n5. Vosotros/as: os habéis sentado cerca de la ventana.\n6. Ellos / Ellas / Ustedes: se han sentado cerca de la ventana.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me senté cerca de la ventana.\n2. Tú: te sentaste cerca de la ventana.\n3. Él / Ella / Usted: se sentó cerca de la ventana.\n4. Nosotros/as: nos sentamos cerca de la ventana.\n5. Vosotros/as: os sentasteis cerca de la ventana.\n6. Ellos / Ellas / Ustedes: se sentaron cerca de la ventana.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: me siento cerca de la ventana.\n2. Tú: Tú: te sientas cerca de la ventana.\n3. Él / Ella / Usted: Él / Ella / Usted: se sienta cerca de la ventana.\n4. Nosotros/as: Nosotros/as: nos sentamos cerca de la ventana.\n5. Vosotros/as: Vosotros/as: os sentáis cerca de la ventana.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se sientan cerca de la ventana.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: me he sentado cerca de la ventana.\n2. Tú: Tú: te has sentado cerca de la ventana.\n3. Él / Ella / Usted: Él / Ella / Usted: se ha sentado cerca de la ventana.\n4. Nosotros/as: Nosotros/as: nos hemos sentado cerca de la ventana.\n5. Vosotros/as: Vosotros/as: os habéis sentado cerca de la ventana.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se han sentado cerca de la ventana.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: me senté cerca de la ventana.\n2.  Tú: Tú: te sentaste cerca de la ventana.\n3.  Él / Ella / Usted: Él / Ella / Usted: se sentó cerca de la ventana.\n4.  Nosotros/as: Nosotros/as: nos sentamos cerca de la ventana.\n5.  Vosotros/as: Vosotros/as: os sentasteis cerca de la ventana.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se sentaron cerca de la ventana."
+  },
+  {
+    "spanish": "LEVANTARSE — بلند شدن؛ از خواب بیدار شدن",
+    "persian": "معنی: بلند شدن؛ از خواب بیدار شدن\n\nPresente:\nYo: me levanto\nTú: te levantas\nÉl / Ella / Usted: se levanta\nNosotros/as: nos levantamos\nVosotros/as: os levantáis\nEllos / Ellas / Ustedes: se levantan\n\nPretérito Perfecto Compuesto:\nYo: me he levantado\nTú: te has levantado\nÉl / Ella / Usted: se ha levantado\nNosotros/as: nos hemos levantado\nVosotros/as: os habéis levantado\nEllos / Ellas / Ustedes: se han levantado\n\nPretérito Indefinido:\nYo: me levanté\nTú: te levantaste\nÉl / Ella / Usted: se levantó\nNosotros/as: nos levantamos\nVosotros/as: os levantasteis\nEllos / Ellas / Ustedes: se levantaron",
+    "example": "مثال‌های Presente:\n1. Yo: me levanto a las ocho.\n2. Tú: te levantas a las ocho.\n3. Él / Ella / Usted: se levanta a las ocho.\n4. Nosotros/as: nos levantamos a las ocho.\n5. Vosotros/as: os levantáis a las ocho.\n6. Ellos / Ellas / Ustedes: se levantan a las ocho.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he levantado a las ocho.\n2. Tú: te has levantado a las ocho.\n3. Él / Ella / Usted: se ha levantado a las ocho.\n4. Nosotros/as: nos hemos levantado a las ocho.\n5. Vosotros/as: os habéis levantado a las ocho.\n6. Ellos / Ellas / Ustedes: se han levantado a las ocho.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me levanté a las ocho.\n2. Tú: te levantaste a las ocho.\n3. Él / Ella / Usted: se levantó a las ocho.\n4. Nosotros/as: nos levantamos a las ocho.\n5. Vosotros/as: os levantasteis a las ocho.\n6. Ellos / Ellas / Ustedes: se levantaron a las ocho.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: me levanto a las ocho.\n2. Tú: Tú: te levantas a las ocho.\n3. Él / Ella / Usted: Él / Ella / Usted: se levanta a las ocho.\n4. Nosotros/as: Nosotros/as: nos levantamos a las ocho.\n5. Vosotros/as: Vosotros/as: os levantáis a las ocho.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se levantan a las ocho.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: me he levantado a las ocho.\n2. Tú: Tú: te has levantado a las ocho.\n3. Él / Ella / Usted: Él / Ella / Usted: se ha levantado a las ocho.\n4. Nosotros/as: Nosotros/as: nos hemos levantado a las ocho.\n5. Vosotros/as: Vosotros/as: os habéis levantado a las ocho.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se han levantado a las ocho.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: me levanté a las ocho.\n2.  Tú: Tú: te levantaste a las ocho.\n3.  Él / Ella / Usted: Él / Ella / Usted: se levantó a las ocho.\n4.  Nosotros/as: Nosotros/as: nos levantamos a las ocho.\n5.  Vosotros/as: Vosotros/as: os levantasteis a las ocho.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se levantaron a las ocho."
+  },
+  {
+    "spanish": "PONERSE — پوشیدن؛ به تن کردن",
+    "persian": "معنی: پوشیدن؛ به تن کردن\n\nPresente:\nYo: me pongo\nTú: te pones\nÉl / Ella / Usted: se pone\nNosotros/as: nos ponemos\nVosotros/as: os ponéis\nEllos / Ellas / Ustedes: se ponen\n\nPretérito Perfecto Compuesto:\nYo: me he puesto\nTú: te has puesto\nÉl / Ella / Usted: se ha puesto\nNosotros/as: nos hemos puesto\nVosotros/as: os habéis puesto\nEllos / Ellas / Ustedes: se han puesto\n\nPretérito Indefinido:\nYo: me puse\nTú: te pusiste\nÉl / Ella / Usted: se puso\nNosotros/as: nos pusimos\nVosotros/as: os pusisteis\nEllos / Ellas / Ustedes: se pusieron",
+    "example": "مثال‌های Presente:\n1. Yo: me pongo la chaqueta.\n2. Tú: te pones la chaqueta.\n3. Él / Ella / Usted: se pone la chaqueta.\n4. Nosotros/as: nos ponemos la chaqueta.\n5. Vosotros/as: os ponéis la chaqueta.\n6. Ellos / Ellas / Ustedes: se ponen la chaqueta.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he puesto la chaqueta.\n2. Tú: te has puesto la chaqueta.\n3. Él / Ella / Usted: se ha puesto la chaqueta.\n4. Nosotros/as: nos hemos puesto la chaqueta.\n5. Vosotros/as: os habéis puesto la chaqueta.\n6. Ellos / Ellas / Ustedes: se han puesto la chaqueta.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me puse la chaqueta.\n2. Tú: te pusiste la chaqueta.\n3. Él / Ella / Usted: se puso la chaqueta.\n4. Nosotros/as: nos pusimos la chaqueta.\n5. Vosotros/as: os pusisteis la chaqueta.\n6. Ellos / Ellas / Ustedes: se pusieron la chaqueta.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: me pongo la chaqueta.\n2. Tú: Tú: te pones la chaqueta.\n3. Él / Ella / Usted: Él / Ella / Usted: se pone la chaqueta.\n4. Nosotros/as: Nosotros/as: nos ponemos la chaqueta.\n5. Vosotros/as: Vosotros/as: os ponéis la chaqueta.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se ponen la chaqueta.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: me he puesto la chaqueta.\n2. Tú: Tú: te has puesto la chaqueta.\n3. Él / Ella / Usted: Él / Ella / Usted: se ha puesto la chaqueta.\n4. Nosotros/as: Nosotros/as: nos hemos puesto la chaqueta.\n5. Vosotros/as: Vosotros/as: os habéis puesto la chaqueta.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se han puesto la chaqueta.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: me puse la chaqueta.\n2.  Tú: Tú: te pusiste la chaqueta.\n3.  Él / Ella / Usted: Él / Ella / Usted: se puso la chaqueta.\n4.  Nosotros/as: Nosotros/as: nos pusimos la chaqueta.\n5.  Vosotros/as: Vosotros/as: os pusisteis la chaqueta.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se pusieron la chaqueta."
+  },
+  {
+    "spanish": "VESTIRSE — لباس پوشیدن",
+    "persian": "معنی: لباس پوشیدن\n\nPresente:\nYo: me visto\nTú: te vistes\nÉl / Ella / Usted: se viste\nNosotros/as: nos vestimos\nVosotros/as: os vestís\nEllos / Ellas / Ustedes: se visten\n\nPretérito Perfecto Compuesto:\nYo: me he vestido\nTú: te has vestido\nÉl / Ella / Usted: se ha vestido\nNosotros/as: nos hemos vestido\nVosotros/as: os habéis vestido\nEllos / Ellas / Ustedes: se han vestido\n\nPretérito Indefinido:\nYo: me vestí\nTú: te vestiste\nÉl / Ella / Usted: se vistió\nNosotros/as: nos vestimos\nVosotros/as: os vestisteis\nEllos / Ellas / Ustedes: se vistieron",
+    "example": "مثال‌های Presente:\n1. Yo: me visto rápidamente.\n2. Tú: te vistes rápidamente.\n3. Él / Ella / Usted: se viste rápidamente.\n4. Nosotros/as: nos vestimos rápidamente.\n5. Vosotros/as: os vestís rápidamente.\n6. Ellos / Ellas / Ustedes: se visten rápidamente.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he vestido rápidamente.\n2. Tú: te has vestido rápidamente.\n3. Él / Ella / Usted: se ha vestido rápidamente.\n4. Nosotros/as: nos hemos vestido rápidamente.\n5. Vosotros/as: os habéis vestido rápidamente.\n6. Ellos / Ellas / Ustedes: se han vestido rápidamente.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me vestí rápidamente.\n2. Tú: te vestiste rápidamente.\n3. Él / Ella / Usted: se vistió rápidamente.\n4. Nosotros/as: nos vestimos rápidamente.\n5. Vosotros/as: os vestisteis rápidamente.\n6. Ellos / Ellas / Ustedes: se vistieron rápidamente.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: me visto rápidamente.\n2. Tú: Tú: te vistes rápidamente.\n3. Él / Ella / Usted: Él / Ella / Usted: se viste rápidamente.\n4. Nosotros/as: Nosotros/as: nos vestimos rápidamente.\n5. Vosotros/as: Vosotros/as: os vestís rápidamente.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se visten rápidamente.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: me he vestido rápidamente.\n2. Tú: Tú: te has vestido rápidamente.\n3. Él / Ella / Usted: Él / Ella / Usted: se ha vestido rápidamente.\n4. Nosotros/as: Nosotros/as: nos hemos vestido rápidamente.\n5. Vosotros/as: Vosotros/as: os habéis vestido rápidamente.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se han vestido rápidamente.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: me vestí rápidamente.\n2.  Tú: Tú: te vestiste rápidamente.\n3.  Él / Ella / Usted: Él / Ella / Usted: se vistió rápidamente.\n4.  Nosotros/as: Nosotros/as: nos vestimos rápidamente.\n5.  Vosotros/as: Vosotros/as: os vestisteis rápidamente.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se vistieron rápidamente."
+  },
+  {
+    "spanish": "QUEDARSE — ماندن",
+    "persian": "معنی: ماندن\n\nPresente:\nYo: me quedo\nTú: te quedas\nÉl / Ella / Usted: se queda\nNosotros/as: nos quedamos\nVosotros/as: os quedáis\nEllos / Ellas / Ustedes: se quedan\n\nPretérito Perfecto Compuesto:\nYo: me he quedado\nTú: te has quedado\nÉl / Ella / Usted: se ha quedado\nNosotros/as: nos hemos quedado\nVosotros/as: os habéis quedado\nEllos / Ellas / Ustedes: se han quedado\n\nPretérito Indefinido:\nYo: me quedé\nTú: te quedaste\nÉl / Ella / Usted: se quedó\nNosotros/as: nos quedamos\nVosotros/as: os quedasteis\nEllos / Ellas / Ustedes: se quedaron",
+    "example": "مثال‌های Presente:\n1. Yo: me quedo en el hotel.\n2. Tú: te quedas en el hotel.\n3. Él / Ella / Usted: se queda en el hotel.\n4. Nosotros/as: nos quedamos en el hotel.\n5. Vosotros/as: os quedáis en el hotel.\n6. Ellos / Ellas / Ustedes: se quedan en el hotel.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: me he quedado en el hotel.\n2. Tú: te has quedado en el hotel.\n3. Él / Ella / Usted: se ha quedado en el hotel.\n4. Nosotros/as: nos hemos quedado en el hotel.\n5. Vosotros/as: os habéis quedado en el hotel.\n6. Ellos / Ellas / Ustedes: se han quedado en el hotel.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: me quedé en el hotel.\n2. Tú: te quedaste en el hotel.\n3. Él / Ella / Usted: se quedó en el hotel.\n4. Nosotros/as: nos quedamos en el hotel.\n5. Vosotros/as: os quedasteis en el hotel.\n6. Ellos / Ellas / Ustedes: se quedaron en el hotel.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: me quedo en el hotel.\n2. Tú: Tú: te quedas en el hotel.\n3. Él / Ella / Usted: Él / Ella / Usted: se queda en el hotel.\n4. Nosotros/as: Nosotros/as: nos quedamos en el hotel.\n5. Vosotros/as: Vosotros/as: os quedáis en el hotel.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se quedan en el hotel.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: me he quedado en el hotel.\n2. Tú: Tú: te has quedado en el hotel.\n3. Él / Ella / Usted: Él / Ella / Usted: se ha quedado en el hotel.\n4. Nosotros/as: Nosotros/as: nos hemos quedado en el hotel.\n5. Vosotros/as: Vosotros/as: os habéis quedado en el hotel.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se han quedado en el hotel.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: me quedé en el hotel.\n2.  Tú: Tú: te quedaste en el hotel.\n3.  Él / Ella / Usted: Él / Ella / Usted: se quedó en el hotel.\n4.  Nosotros/as: Nosotros/as: nos quedamos en el hotel.\n5.  Vosotros/as: Vosotros/as: os quedasteis en el hotel.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: se quedaron en el hotel."
+  },
+  {
+    "spanish": "ALQUILAR — اجاره کردن",
+    "persian": "معنی: اجاره کردن\n\nPresente:\nYo: alquilo\nTú: alquilas\nÉl / Ella / Usted: alquila\nNosotros/as: alquilamos\nVosotros/as: alquiláis\nEllos / Ellas / Ustedes: alquilan\n\nPretérito Perfecto Compuesto:\nYo: he alquilado\nTú: has alquilado\nÉl / Ella / Usted: ha alquilado\nNosotros/as: hemos alquilado\nVosotros/as: habéis alquilado\nEllos / Ellas / Ustedes: han alquilado\n\nPretérito Indefinido:\nYo: alquilé\nTú: alquilaste\nÉl / Ella / Usted: alquiló\nNosotros/as: alquilamos\nVosotros/as: alquilasteis\nEllos / Ellas / Ustedes: alquilaron",
+    "example": "مثال‌های Presente:\n1. Yo: alquilo una bicicleta.\n2. Tú: alquilas una bicicleta.\n3. Él / Ella / Usted: alquila una bicicleta.\n4. Nosotros/as: alquilamos una bicicleta.\n5. Vosotros/as: alquiláis una bicicleta.\n6. Ellos / Ellas / Ustedes: alquilan una bicicleta.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he alquilado una bicicleta.\n2. Tú: has alquilado una bicicleta.\n3. Él / Ella / Usted: ha alquilado una bicicleta.\n4. Nosotros/as: hemos alquilado una bicicleta.\n5. Vosotros/as: habéis alquilado una bicicleta.\n6. Ellos / Ellas / Ustedes: han alquilado una bicicleta.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: alquilé una bicicleta.\n2. Tú: alquilaste una bicicleta.\n3. Él / Ella / Usted: alquiló una bicicleta.\n4. Nosotros/as: alquilamos una bicicleta.\n5. Vosotros/as: alquilasteis una bicicleta.\n6. Ellos / Ellas / Ustedes: alquilaron una bicicleta.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: alquilo una bicicleta.\n2. Tú: Tú: alquilas una bicicleta.\n3. Él / Ella / Usted: Él / Ella / Usted: alquila una bicicleta.\n4. Nosotros/as: Nosotros/as: alquilamos una bicicleta.\n5. Vosotros/as: Vosotros/as: alquiláis una bicicleta.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: alquilan una bicicleta.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: he alquilado una bicicleta.\n2. Tú: Tú: has alquilado una bicicleta.\n3. Él / Ella / Usted: Él / Ella / Usted: ha alquilado una bicicleta.\n4. Nosotros/as: Nosotros/as: hemos alquilado una bicicleta.\n5. Vosotros/as: Vosotros/as: habéis alquilado una bicicleta.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: han alquilado una bicicleta.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: alquilé una bicicleta.\n2.  Tú: Tú: alquilaste una bicicleta.\n3.  Él / Ella / Usted: Él / Ella / Usted: alquiló una bicicleta.\n4.  Nosotros/as: Nosotros/as: alquilamos una bicicleta.\n5.  Vosotros/as: Vosotros/as: alquilasteis una bicicleta.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: alquilaron una bicicleta."
+  },
+  {
+    "spanish": "DECIDIR — تصمیم گرفتن",
+    "persian": "معنی: تصمیم گرفتن\n\nPresente:\nYo: decido\nTú: decides\nÉl / Ella / Usted: decide\nNosotros/as: decidimos\nVosotros/as: decidís\nEllos / Ellas / Ustedes: deciden\n\nPretérito Perfecto Compuesto:\nYo: he decidido\nTú: has decidido\nÉl / Ella / Usted: ha decidido\nNosotros/as: hemos decidido\nVosotros/as: habéis decidido\nEllos / Ellas / Ustedes: han decidido\n\nPretérito Indefinido:\nYo: decidí\nTú: decidiste\nÉl / Ella / Usted: decidió\nNosotros/as: decidimos\nVosotros/as: decidisteis\nEllos / Ellas / Ustedes: decidieron",
+    "example": "مثال‌های Presente:\n1. Yo: decido viajar en verano.\n2. Tú: decides viajar en verano.\n3. Él / Ella / Usted: decide viajar en verano.\n4. Nosotros/as: decidimos viajar en verano.\n5. Vosotros/as: decidís viajar en verano.\n6. Ellos / Ellas / Ustedes: deciden viajar en verano.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he decidido viajar en verano.\n2. Tú: has decidido viajar en verano.\n3. Él / Ella / Usted: ha decidido viajar en verano.\n4. Nosotros/as: hemos decidido viajar en verano.\n5. Vosotros/as: habéis decidido viajar en verano.\n6. Ellos / Ellas / Ustedes: han decidido viajar en verano.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: decidí viajar en verano.\n2. Tú: decidiste viajar en verano.\n3. Él / Ella / Usted: decidió viajar en verano.\n4. Nosotros/as: decidimos viajar en verano.\n5. Vosotros/as: decidisteis viajar en verano.\n6. Ellos / Ellas / Ustedes: decidieron viajar en verano.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: decido viajar en verano.\n2. Tú: Tú: decides viajar en verano.\n3. Él / Ella / Usted: Él / Ella / Usted: decide viajar en verano.\n4. Nosotros/as: Nosotros/as: decidimos viajar en verano.\n5. Vosotros/as: Vosotros/as: decidís viajar en verano.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: deciden viajar en verano.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: he decidido viajar en verano.\n2. Tú: Tú: has decidido viajar en verano.\n3. Él / Ella / Usted: Él / Ella / Usted: ha decidido viajar en verano.\n4. Nosotros/as: Nosotros/as: hemos decidido viajar en verano.\n5. Vosotros/as: Vosotros/as: habéis decidido viajar en verano.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: han decidido viajar en verano.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: decidí viajar en verano.\n2.  Tú: Tú: decidiste viajar en verano.\n3.  Él / Ella / Usted: Él / Ella / Usted: decidió viajar en verano.\n4.  Nosotros/as: Nosotros/as: decidimos viajar en verano.\n5.  Vosotros/as: Vosotros/as: decidisteis viajar en verano.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: decidieron viajar en verano."
+  },
+  {
+    "spanish": "ELEGIR — انتخاب کردن",
+    "persian": "معنی: انتخاب کردن\n\nPresente:\nYo: elijo\nTú: eliges\nÉl / Ella / Usted: elige\nNosotros/as: elegimos\nVosotros/as: elegís\nEllos / Ellas / Ustedes: eligen\n\nPretérito Perfecto Compuesto:\nYo: he elegido\nTú: has elegido\nÉl / Ella / Usted: ha elegido\nNosotros/as: hemos elegido\nVosotros/as: habéis elegido\nEllos / Ellas / Ustedes: han elegido\n\nPretérito Indefinido:\nYo: elegí\nTú: elegiste\nÉl / Ella / Usted: eligió\nNosotros/as: elegimos\nVosotros/as: elegisteis\nEllos / Ellas / Ustedes: eligieron",
+    "example": "مثال‌های Presente:\n1. Yo: elijo una habitación.\n2. Tú: eliges una habitación.\n3. Él / Ella / Usted: elige una habitación.\n4. Nosotros/as: elegimos una habitación.\n5. Vosotros/as: elegís una habitación.\n6. Ellos / Ellas / Ustedes: eligen una habitación.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he elegido una habitación.\n2. Tú: has elegido una habitación.\n3. Él / Ella / Usted: ha elegido una habitación.\n4. Nosotros/as: hemos elegido una habitación.\n5. Vosotros/as: habéis elegido una habitación.\n6. Ellos / Ellas / Ustedes: han elegido una habitación.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: elegí una habitación.\n2. Tú: elegiste una habitación.\n3. Él / Ella / Usted: eligió una habitación.\n4. Nosotros/as: elegimos una habitación.\n5. Vosotros/as: elegisteis una habitación.\n6. Ellos / Ellas / Ustedes: eligieron una habitación.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: elijo una habitación.\n2. Tú: Tú: eliges una habitación.\n3. Él / Ella / Usted: Él / Ella / Usted: elige una habitación.\n4. Nosotros/as: Nosotros/as: elegimos una habitación.\n5. Vosotros/as: Vosotros/as: elegís una habitación.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: eligen una habitación.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: he elegido una habitación.\n2. Tú: Tú: has elegido una habitación.\n3. Él / Ella / Usted: Él / Ella / Usted: ha elegido una habitación.\n4. Nosotros/as: Nosotros/as: hemos elegido una habitación.\n5. Vosotros/as: Vosotros/as: habéis elegido una habitación.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: han elegido una habitación.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: elegí una habitación.\n2.  Tú: Tú: elegiste una habitación.\n3.  Él / Ella / Usted: Él / Ella / Usted: eligió una habitación.\n4.  Nosotros/as: Nosotros/as: elegimos una habitación.\n5.  Vosotros/as: Vosotros/as: elegisteis una habitación.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: eligieron una habitación."
+  },
+  {
+    "spanish": "TRAER — آوردن",
+    "persian": "معنی: آوردن\n\nPresente:\nYo: traigo\nTú: traes\nÉl / Ella / Usted: trae\nNosotros/as: traemos\nVosotros/as: traéis\nEllos / Ellas / Ustedes: traen\n\nPretérito Perfecto Compuesto:\nYo: he traído\nTú: has traído\nÉl / Ella / Usted: ha traído\nNosotros/as: hemos traído\nVosotros/as: habéis traído\nEllos / Ellas / Ustedes: han traído\n\nPretérito Indefinido:\nYo: traje\nTú: trajiste\nÉl / Ella / Usted: trajo\nNosotros/as: trajimos\nVosotros/as: trajisteis\nEllos / Ellas / Ustedes: trajeron",
+    "example": "مثال‌های Presente:\n1. Yo: traigo agua para el viaje.\n2. Tú: traes agua para el viaje.\n3. Él / Ella / Usted: trae agua para el viaje.\n4. Nosotros/as: traemos agua para el viaje.\n5. Vosotros/as: traéis agua para el viaje.\n6. Ellos / Ellas / Ustedes: traen agua para el viaje.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Yo: he traído agua para el viaje.\n2. Tú: has traído agua para el viaje.\n3. Él / Ella / Usted: ha traído agua para el viaje.\n4. Nosotros/as: hemos traído agua para el viaje.\n5. Vosotros/as: habéis traído agua para el viaje.\n6. Ellos / Ellas / Ustedes: han traído agua para el viaje.\n\nمثال‌های Pretérito Indefinido:\n1. Yo: traje agua para el viaje.\n2. Tú: trajiste agua para el viaje.\n3. Él / Ella / Usted: trajo agua para el viaje.\n4. Nosotros/as: trajimos agua para el viaje.\n5. Vosotros/as: trajisteis agua para el viaje.\n6. Ellos / Ellas / Ustedes: trajeron agua para el viaje.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. Yo: Yo: traigo agua para el viaje.\n2. Tú: Tú: traes agua para el viaje.\n3. Él / Ella / Usted: Él / Ella / Usted: trae agua para el viaje.\n4. Nosotros/as: Nosotros/as: traemos agua para el viaje.\n5. Vosotros/as: Vosotros/as: traéis agua para el viaje.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: traen agua para el viaje.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. Yo: Yo: he traído agua para el viaje.\n2. Tú: Tú: has traído agua para el viaje.\n3. Él / Ella / Usted: Él / Ella / Usted: ha traído agua para el viaje.\n4. Nosotros/as: Nosotros/as: hemos traído agua para el viaje.\n5. Vosotros/as: Vosotros/as: habéis traído agua para el viaje.\n6. Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: han traído agua para el viaje.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1.  Yo: Yo: traje agua para el viaje.\n2.  Tú: Tú: trajiste agua para el viaje.\n3.  Él / Ella / Usted: Él / Ella / Usted: trajo agua para el viaje.\n4.  Nosotros/as: Nosotros/as: trajimos agua para el viaje.\n5.  Vosotros/as: Vosotros/as: trajisteis agua para el viaje.\n6.  Ellos / Ellas / Ustedes: Ellos / Ellas / Ustedes: trajeron agua para el viaje."
+  },
+  {
+    "spanish": "LLOVER — باران باریدن",
+    "persian": "معنی: باران باریدن\n\nPresente:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: llueve\n\nPretérito Perfecto Compuesto:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: ha llovido\n\nPretérito Indefinido:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: llovió",
+    "example": "مثال‌های Presente:\n1. Hoy llueve mucho.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Hoy ha llovido mucho.\n\nمثال‌های Pretérito Indefinido:\n1. Ayer llovió mucho.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. امروز باران زیادی می‌بارد.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. امروز باران زیادی باریده است.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. دیروز باران زیادی بارید."
+  },
+  {
+    "spanish": "NEVAR — برف باریدن",
+    "persian": "معنی: برف باریدن\n\nPresente:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: nieva\n\nPretérito Perfecto Compuesto:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: ha nevado\n\nPretérito Indefinido:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: nevó",
+    "example": "مثال‌های Presente:\n1. Hoy llueve mucho.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Hoy ha llovido mucho.\n\nمثال‌های Pretérito Indefinido:\n1. Ayer llovió mucho.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. امروز باران زیادی می‌بارد.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. امروز باران زیادی باریده است.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. دیروز باران زیادی بارید."
+  },
+  {
+    "spanish": "estar nublado",
+    "persian": "ابری بودن هوا",
+    "example": "Hoy está nublado.",
+    "example_persian": "امروز هوا ابری است."
+  },
+  {
+    "spanish": "hacer buen tiempo",
+    "persian": "هوای خوب بودن",
+    "example": "Mañana va a hacer buen tiempo.",
+    "example_persian": "فردا هوا خوب خواهد بود."
+  },
+  {
+    "spanish": "hacer mal tiempo",
+    "persian": "هوای بد بودن",
+    "example": "En la montaña hace mal tiempo.",
+    "example_persian": "در کوهستان هوا بد است."
+  },
+  {
+    "spanish": "hacer frío",
+    "persian": "سرد بودن هوا",
+    "example": "En enero hace frío.",
+    "example_persian": "در ژانویه هوا سرد است."
+  },
+  {
+    "spanish": "hacer calor",
+    "persian": "گرم بودن هوا",
+    "example": "En agosto hace mucho calor.",
+    "example_persian": "در اوت هوا خیلی گرم است."
   }
 ]
