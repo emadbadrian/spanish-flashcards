@@ -7472,8 +7472,8 @@
   {
     "spanish": "la frontera",
     "persian": "مرز",
-    "example": "Guatemala limita con México.",
-    "example_persian": "گواتمالا با مکزیک هم‌مرز است."
+    "example": "La frontera entre Guatemala y México está abierta.",
+    "example_persian": "مرز بین گواتمالا و مکزیک باز است."
   },
   {
     "spanish": "la religión",
@@ -7820,8 +7820,8 @@
   {
     "spanish": "NEVAR — برف باریدن",
     "persian": "معنی: برف باریدن\n\nPresente:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: nieva\n\nPretérito Perfecto Compuesto:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: ha nevado\n\nPretérito Indefinido:\nفقط به‌صورت غیرشخصی، سوم‌شخص مفرد: nevó",
-    "example": "مثال‌های Presente:\n1. Hoy llueve mucho.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Hoy ha llovido mucho.\n\nمثال‌های Pretérito Indefinido:\n1. Ayer llovió mucho.",
-    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. امروز باران زیادی می‌بارد.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. امروز باران زیادی باریده است.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. دیروز باران زیادی بارید."
+    "example": "مثال‌های Presente:\n1. En invierno nieva mucho.\n\nمثال‌های Pretérito Perfecto Compuesto:\n1. Este año ha nevado mucho.\n\nمثال‌های Pretérito Indefinido:\n1. Ayer nevó mucho.",
+    "example_persian": "ترجمهٔ مثال‌های Presente:\n1. در زمستان برف زیادی می‌بارد.\n\nترجمهٔ مثال‌های Pretérito Perfecto Compuesto:\n1. امسال برف زیادی باریده است.\n\nترجمهٔ مثال‌های Pretérito Indefinido:\n1. دیروز برف زیادی بارید."
   },
   {
     "spanish": "estar nublado",
@@ -8066,8 +8066,8 @@
   {
     "spanish": "la ducha",
     "persian": "دوش؛ دوش حمام",
-    "example": "Me ducho por la mañana.",
-    "example_persian": "صبح دوش می‌گیرم."
+    "example": "La ducha está en el baño.",
+    "example_persian": "دوش در حمام است."
   },
   {
     "spanish": "la cama",
