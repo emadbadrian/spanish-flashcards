@@ -1,9 +1,9 @@
-
 import os
 import json
 import random
 import hashlib
 import html
+import time
 import requests
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -17,6 +17,9 @@ CHANNEL_ID = os.environ.get("CHANNEL_ID")
 
 WORDS_FILE = "words.json"
 STATE_FILE = "word_state.json"
+
+MAX_SEND_ATTEMPTS = 4
+REQUEST_TIMEOUT = 20
 
 
 def load_words():
@@ -94,6 +97,68 @@ def save_state(state):
     os.replace(temp_file, STATE_FILE)
 
 
+def send_telegram_message(url, message):
+    payload = {
+        "chat_id": CHANNEL_ID,
+        "text": message,
+        "parse_mode": "HTML"
+    }
+
+    for attempt in range(1, MAX_SEND_ATTEMPTS + 1):
+        try:
+            response = requests.post(
+                url,
+                data=payload,
+                timeout=REQUEST_TIMEOUT
+            )
+
+            # Retry rate limits and temporary Telegram server errors.
+            if response.status_code == 429 or response.status_code >= 500:
+                if attempt == MAX_SEND_ATTEMPTS:
+                    response.raise_for_status()
+
+                retry_after = 0
+                try:
+                    retry_after = int(
+                        response.json().get("parameters", {}).get("retry_after", 0)
+                    )
+                except (ValueError, TypeError, json.JSONDecodeError):
+                    pass
+
+                delay = min(retry_after, 30) if retry_after > 0 else min(2 ** attempt, 15)
+                print(
+                    f"Telegram temporarily unavailable "
+                    f"(HTTP {response.status_code}). "
+                    f"Retrying in {delay}s ({attempt}/{MAX_SEND_ATTEMPTS})."
+                )
+                time.sleep(delay)
+                continue
+
+            # Do not retry permanent client errors such as invalid chat_id or token.
+            response.raise_for_status()
+
+            result = response.json()
+            if not result.get("ok"):
+                raise RuntimeError(f"Telegram API rejected the message: {result}")
+
+            return result
+
+        except (requests.Timeout, requests.ConnectionError) as error:
+            if attempt == MAX_SEND_ATTEMPTS:
+                raise RuntimeError(
+                    f"Could not connect to Telegram after {MAX_SEND_ATTEMPTS} attempts: {error}"
+                ) from error
+
+            delay = min(2 ** attempt, 15) + random.uniform(0, 1)
+            print(
+                f"Telegram connection failed: {error}. "
+                f"Retrying in {delay:.1f}s ({attempt}/{MAX_SEND_ATTEMPTS})."
+            )
+            time.sleep(delay)
+
+    raise RuntimeError("Telegram message could not be sent.")
+
+
 def main():
     now = datetime.now(ZoneInfo(TIMEZONE))
 
@@ -129,18 +194,9 @@ def main():
 
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
-    response = requests.post(
-        url,
-        data={
-            "chat_id": CHANNEL_ID,
-            "text": message,
-            "parse_mode": "HTML"
-        },
-        timeout=20
-    )
-    response.raise_for_status()
+    send_telegram_message(url, message)
 
-    # Save progress after successful delivery
+    # Save progress only after Telegram confirms successful delivery.
     state["next_index"] += 1
     save_state(state)
 
