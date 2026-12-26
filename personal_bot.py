@@ -275,7 +275,7 @@ def main():
             if time.time() - last_schedule_check >= 10:
                 process_due(words)
                 last_schedule_check = time.time()
-            updates = api("getUpdates", {"offset": offset, "timeout": POLL_TIMEOUT, "allowed_updates": ["message", "callback_query"]})
+            poll_payload = {"timeout": POLL_TIMEOUT, "allowed_updates": ["message", "callback_query"]}\n            if offset is not None:\n                poll_payload["offset"] = offset\n            updates = api("getUpdates", poll_payload)
             for update in updates:
                 offset = update["update_id"] + 1
                 try:
